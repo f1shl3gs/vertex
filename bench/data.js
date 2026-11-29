@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795950603167,
+  "lastUpdate": 1795951060705,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "383d58adf8de30ddb067ac9f44695bd84b090d1f",
-          "message": "Merge pull request #2972 from f1shl3gs/dependabot/cargo/http-body-util-0.1.4\n\nchore(deps): bump http-body-util from 0.1.3 to 0.1.4",
-          "timestamp": "2026-07-15T22:54:18+08:00",
-          "tree_id": "1c2fbf73e02f8565721b4c7b637ff42a9c022af5",
-          "url": "https://github.com/f1shl3gs/vertex/commit/383d58adf8de30ddb067ac9f44695bd84b090d1f"
-        },
-        "date": 1784127390139,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 501050,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 383640,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2dc46aed7312e3f5ac4bcd2ce106b54471452fda",
+          "message": "Merge pull request #3101 from f1shl3gs/cargo/upgrade\n\ncargo: upgrade",
+          "timestamp": "2026-11-29T19:15:18+08:00",
+          "tree_id": "3c925c43ef7c0bdc1b6efa31258fde61108bc367",
+          "url": "https://github.com/f1shl3gs/vertex/commit/2dc46aed7312e3f5ac4bcd2ce106b54471452fda"
+        },
+        "date": 1795951040493,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 380560,
             "unit": "ns/op"
           }
         ]
