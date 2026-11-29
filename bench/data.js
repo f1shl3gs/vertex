@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795940543273,
+  "lastUpdate": 1795940563517,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "6105b43ab77847b8ae74a35efbe3bc15ec7d55de",
-          "message": "Merge pull request #2961 from f1shl3gs/dependabot/cargo/crossbeam-utils-0.8.22\n\nchore(deps): bump crossbeam-utils from 0.8.21 to 0.8.22",
-          "timestamp": "2026-07-10T15:59:03+08:00",
-          "tree_id": "54874e9a21d40adc8bf13e09d6c2fb4bc77f8c9d",
-          "url": "https://github.com/f1shl3gs/vertex/commit/6105b43ab77847b8ae74a35efbe3bc15ec7d55de"
-        },
-        "date": 1783670495060,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 535910,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 387070,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "73bf8083bf550a1b1d36dfc3dca303c75a9280d9",
+          "message": "Merge pull request #3099 from f1shl3gs/dependabot/cargo/crc32fast-1.5.6\n\nchore(deps): bump crc32fast from 1.5.5 to 1.5.6",
+          "timestamp": "2026-11-29T16:20:04+08:00",
+          "tree_id": "012584c7a3e701bfa4e0a3e6964787c3b68e01c4",
+          "url": "https://github.com/f1shl3gs/vertex/commit/73bf8083bf550a1b1d36dfc3dca303c75a9280d9"
+        },
+        "date": 1795940546417,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 384320,
             "unit": "ns/op"
           }
         ]
