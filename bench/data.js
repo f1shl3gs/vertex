@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795940774718,
+  "lastUpdate": 1795940959153,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b0ccc4b00de2b40111f9df24c543bdb5d21ea12a",
-          "message": "Merge pull request #2979 from f1shl3gs/misc/update_deps\n\nmisc: update deps",
-          "timestamp": "2026-07-20T01:27:08+08:00",
-          "tree_id": "8ca1a4dcedb3738f1a16ef1af7db27da6463ce95",
-          "url": "https://github.com/f1shl3gs/vertex/commit/b0ccc4b00de2b40111f9df24c543bdb5d21ea12a"
-        },
-        "date": 1784482738373,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 623,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41916,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "6f68b0a76229ab739703a3d0de9109d01dbf1734",
           "message": "Merge pull request #2990 from f1shl3gs/deps/update\n\ndpes: update",
           "timestamp": "2026-07-20T22:02:50+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41925.3,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "73bf8083bf550a1b1d36dfc3dca303c75a9280d9",
+          "message": "Merge pull request #3099 from f1shl3gs/dependabot/cargo/crc32fast-1.5.6\n\nchore(deps): bump crc32fast from 1.5.5 to 1.5.6",
+          "timestamp": "2026-11-29T16:20:04+08:00",
+          "tree_id": "012584c7a3e701bfa4e0a3e6964787c3b68e01c4",
+          "url": "https://github.com/f1shl3gs/vertex/commit/73bf8083bf550a1b1d36dfc3dca303c75a9280d9"
+        },
+        "date": 1795940941770,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 451,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41914.5,
             "unit": "KiB"
           }
         ]
