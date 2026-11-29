@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795941093202,
+  "lastUpdate": 1795941107950,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "8823fbc19cc70b474ab20c7c1bf462bf57e95681",
-          "message": "Merge pull request #2991 from f1shl3gs/deps/update_syn_to_3.0.2\n\ndeps: bump syn to 3.0.2",
-          "timestamp": "2026-07-20T22:19:49+08:00",
-          "tree_id": "413ea55e3531c78ff199183266b1ff9eef2775dc",
-          "url": "https://github.com/f1shl3gs/vertex/commit/8823fbc19cc70b474ab20c7c1bf462bf57e95681"
-        },
-        "date": 1784557889093,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 600,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41918.1,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "5e1271f5241b7b3946c0e8fe4f45802bc8c638b4",
           "message": "Merge pull request #2992 from f1shl3gs/deps/bump_hyper_to_1.11.0\n\ndeps: bump hyper to 1.11.0",
           "timestamp": "2026-07-20T22:39:38+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41925.3,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b592bd531c3d02bdadf69cfa9769050f0861093a",
+          "message": "Merge pull request #3098 from f1shl3gs/dependabot/cargo/zstd-0.14.5\n\nchore(deps): bump zstd from 0.14.4 to 0.14.5",
+          "timestamp": "2026-11-29T16:22:13+08:00",
+          "tree_id": "0a629151ae8b8ca216b44774a5a9e1a1c13c8f23",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b592bd531c3d02bdadf69cfa9769050f0861093a"
+        },
+        "date": 1795941089665,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 457,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41926,
             "unit": "KiB"
           }
         ]
