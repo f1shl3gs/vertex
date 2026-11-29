@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795941063846,
+  "lastUpdate": 1795941093202,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "6f68b0a76229ab739703a3d0de9109d01dbf1734",
-          "message": "Merge pull request #2990 from f1shl3gs/deps/update\n\ndpes: update",
-          "timestamp": "2026-07-20T22:02:50+08:00",
-          "tree_id": "d56723e066fdb8aa57f8221781ac5c6684fe12b7",
-          "url": "https://github.com/f1shl3gs/vertex/commit/6f68b0a76229ab739703a3d0de9109d01dbf1734"
-        },
-        "date": 1784556853797,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 587,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41918.4,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "8823fbc19cc70b474ab20c7c1bf462bf57e95681",
           "message": "Merge pull request #2991 from f1shl3gs/deps/update_syn_to_3.0.2\n\ndeps: bump syn to 3.0.2",
           "timestamp": "2026-07-20T22:19:49+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41914.5,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b9f20573efca4dd495b47ed56934c6e8e3c83e4b",
+          "message": "Merge pull request #3097 from f1shl3gs/dependabot/cargo/lru-0.19.2\n\nchore(deps): bump lru from 0.19.1 to 0.19.2",
+          "timestamp": "2026-11-29T16:22:36+08:00",
+          "tree_id": "896e715d91de946630114621b022038f3a220a88",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b9f20573efca4dd495b47ed56934c6e8e3c83e4b"
+        },
+        "date": 1795941073637,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 435,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41925.3,
             "unit": "KiB"
           }
         ]
