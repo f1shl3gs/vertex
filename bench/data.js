@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795940692514,
+  "lastUpdate": 1795940697649,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "c47df6447e86d80133dd4ccc3f49a6b4441fdade",
-          "message": "Merge pull request #2970 from f1shl3gs/dependabot/cargo/thrift-0.24.0\n\nchore(deps): bump thrift from 0.23.0 to 0.24.0",
-          "timestamp": "2026-07-13T15:44:41+08:00",
-          "tree_id": "4b41c3da8b53abda08de9712997b4b146eed2d6a",
-          "url": "https://github.com/f1shl3gs/vertex/commit/c47df6447e86d80133dd4ccc3f49a6b4441fdade"
-        },
-        "date": 1783928840907,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 22.3,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 175.77,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 347.06,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 721.1,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "b086ae645d4a3e053fba10d27942836385a2c0a9",
           "message": "Merge pull request #2971 from f1shl3gs/dependabot/cargo/socket2-0.6.5\n\nchore(deps): bump socket2 from 0.6.4 to 0.6.5",
           "timestamp": "2026-07-15T22:53:44+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 705.84,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b592bd531c3d02bdadf69cfa9769050f0861093a",
+          "message": "Merge pull request #3098 from f1shl3gs/dependabot/cargo/zstd-0.14.5\n\nchore(deps): bump zstd from 0.14.4 to 0.14.5",
+          "timestamp": "2026-11-29T16:22:13+08:00",
+          "tree_id": "0a629151ae8b8ca216b44774a5a9e1a1c13c8f23",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b592bd531c3d02bdadf69cfa9769050f0861093a"
+        },
+        "date": 1795940676046,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 17.092,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 127.68,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 261.69,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 515.53,
             "unit": "ns/op"
           }
         ]
