@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795954192707,
+  "lastUpdate": 1795954526603,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "4af9d45c990a270eeb11db21e3e83114e250b9fe",
-          "message": "Merge pull request #2995 from f1shl3gs/toolchain/1.97.1\n\ntoolchain: bump to 1.97.1",
-          "timestamp": "2026-07-21T21:29:20+08:00",
-          "tree_id": "e4960f0e7a5aca6886cc0dad0a1cd2a187fe7fde",
-          "url": "https://github.com/f1shl3gs/vertex/commit/4af9d45c990a270eeb11db21e3e83114e250b9fe"
-        },
-        "date": 1784641228143,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 583,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41943.7,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "ee97a5d92a7b6799ce7cccd049ab0ae9c721c104",
           "message": "Merge pull request #2994 from f1shl3gs/dependabot/cargo/tokio-1.53.1\n\nchore(deps): bump tokio from 1.53.0 to 1.53.1",
           "timestamp": "2026-07-21T21:29:48+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41910.9,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a7e0be6bf2ecb7be20f07b025dea51e656eef469",
+          "message": "Merge pull request #3102 from f1shl3gs/cargo/update\n\ncargo: update",
+          "timestamp": "2026-11-29T20:06:07+08:00",
+          "tree_id": "7df013a7e800d454dbbe027d59a46dff270fdb65",
+          "url": "https://github.com/f1shl3gs/vertex/commit/a7e0be6bf2ecb7be20f07b025dea51e656eef469"
+        },
+        "date": 1795954509079,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 457,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 42060.2,
             "unit": "KiB"
           }
         ]
