@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796394925513,
+  "lastUpdate": 1796395266555,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "42e556af270157b173d5629be8315aee318bcf58",
-          "message": "Merge pull request #2975 from f1shl3gs/dependabot/cargo/snap-1.1.2\n\nchore(deps): bump snap from 1.1.1 to 1.1.2",
-          "timestamp": "2026-07-18T13:11:14+08:00",
-          "tree_id": "17c6be55ec8d875db7f075bd04e2c6fa8177e685",
-          "url": "https://github.com/f1shl3gs/vertex/commit/42e556af270157b173d5629be8315aee318bcf58"
-        },
-        "date": 1784352100709,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7372900,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 793140,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 52.203,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "d3a67f89e5e907ddd95ad58433c43b846a5debd0",
           "message": "Merge pull request #2977 from f1shl3gs/dependabot/cargo/regex-1.13.1\n\nchore(deps): bump regex from 1.13.0 to 1.13.1",
           "timestamp": "2026-07-18T13:11:54+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 38.231,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "be4eca6bac22a5906f2c61895033db28f086969e",
+          "message": "Merge pull request #3104 from f1shl3gs/dependabot/cargo/windows-0.101.0\n\nchore(deps): bump windows from 0.62.2 to 0.101.0",
+          "timestamp": "2026-12-04T22:31:40+08:00",
+          "tree_id": "1c403f654973f1431ec5c4cad904506b37bb5f24",
+          "url": "https://github.com/f1shl3gs/vertex/commit/be4eca6bac22a5906f2c61895033db28f086969e"
+        },
+        "date": 1796395247679,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5291900,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 343220,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 37.848,
             "unit": "ns/op"
           }
         ]
