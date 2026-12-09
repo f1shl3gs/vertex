@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796838885420,
+  "lastUpdate": 1796838965020,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "d3a67f89e5e907ddd95ad58433c43b846a5debd0",
-          "message": "Merge pull request #2977 from f1shl3gs/dependabot/cargo/regex-1.13.1\n\nchore(deps): bump regex from 1.13.0 to 1.13.1",
-          "timestamp": "2026-07-18T13:11:54+08:00",
-          "tree_id": "9263c5e603264d5d0a6e26156e3d9e177ba6f0bf",
-          "url": "https://github.com/f1shl3gs/vertex/commit/d3a67f89e5e907ddd95ad58433c43b846a5debd0"
-        },
-        "date": 1784352147107,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7460500,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 862790,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 54.152,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "b0ccc4b00de2b40111f9df24c543bdb5d21ea12a",
           "message": "Merge pull request #2979 from f1shl3gs/misc/update_deps\n\nmisc: update deps",
           "timestamp": "2026-07-20T01:27:08+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 37.848,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ff3dec72efe3dc986f02185dceb59dc2ab112928",
+          "message": "Merge pull request #3105 from f1shl3gs/dependabot/cargo/rustls-0.23.48\n\nchore(deps): bump rustls from 0.23.47 to 0.23.48",
+          "timestamp": "2026-12-10T01:46:00+08:00",
+          "tree_id": "514b36b9db0c51af5765159b18ac7ce8601f59aa",
+          "url": "https://github.com/f1shl3gs/vertex/commit/ff3dec72efe3dc986f02185dceb59dc2ab112928"
+        },
+        "date": 1796838940282,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5795600,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 466090,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 40.93,
             "unit": "ns/op"
           }
         ]
