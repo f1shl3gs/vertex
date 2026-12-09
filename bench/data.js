@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796838591681,
+  "lastUpdate": 1796838885420,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "3e50a46c2ceba53262b9221928e93b389c1234f6",
-          "message": "Merge pull request #3002 from f1shl3gs/dependabot/cargo/tokio-stream-0.1.19\n\nchore(deps): bump tokio-stream from 0.1.18 to 0.1.19",
-          "timestamp": "2026-07-24T12:44:23+08:00",
-          "tree_id": "6588a3e5a3a01c20c05f284c917054c1d00c5de8",
-          "url": "https://github.com/f1shl3gs/vertex/commit/3e50a46c2ceba53262b9221928e93b389c1234f6"
-        },
-        "date": 1784868942287,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 599,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41938.6,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "472325afeb5d8d55e5fd2fafe19d0f685f5ea042",
           "message": "Merge pull request #3001 from f1shl3gs/dependabot/cargo/syn-3.0.3\n\nchore(deps): bump syn from 3.0.2 to 3.0.3",
           "timestamp": "2026-07-24T12:44:40+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 42029.1,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ff3dec72efe3dc986f02185dceb59dc2ab112928",
+          "message": "Merge pull request #3105 from f1shl3gs/dependabot/cargo/rustls-0.23.48\n\nchore(deps): bump rustls from 0.23.47 to 0.23.48",
+          "timestamp": "2026-12-10T01:46:00+08:00",
+          "tree_id": "514b36b9db0c51af5765159b18ac7ce8601f59aa",
+          "url": "https://github.com/f1shl3gs/vertex/commit/ff3dec72efe3dc986f02185dceb59dc2ab112928"
+        },
+        "date": 1796838870232,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 441,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 42038.2,
             "unit": "KiB"
           }
         ]
