@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796904817866,
+  "lastUpdate": 1796904820279,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -2905,45 +2905,6 @@ window.BENCHMARK_DATA = {
       }
     ],
     "metrics": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "6f68b0a76229ab739703a3d0de9109d01dbf1734",
-          "message": "Merge pull request #2990 from f1shl3gs/deps/update\n\ndpes: update",
-          "timestamp": "2026-07-20T22:02:50+08:00",
-          "tree_id": "d56723e066fdb8aa57f8221781ac5c6684fe12b7",
-          "url": "https://github.com/f1shl3gs/vertex/commit/6f68b0a76229ab739703a3d0de9109d01dbf1734"
-        },
-        "date": 1784556321990,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "metrics/without_labels",
-            "value": 39.828,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_2_labels",
-            "value": 88.525,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_4_labels",
-            "value": 158.69,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -6801,6 +6762,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "metrics/with_4_labels",
             "value": 102.75,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cafe3f5df2248073b495b8f8ad01b2787333252e",
+          "message": "Merge pull request #3107 from f1shl3gs/dependabot/cargo/memchr-2.8.4\n\nchore(deps): bump memchr from 2.8.3 to 2.8.4",
+          "timestamp": "2026-12-10T20:10:47+08:00",
+          "tree_id": "dc7826bef3e5a17c05202267ca952c62743db8db",
+          "url": "https://github.com/f1shl3gs/vertex/commit/cafe3f5df2248073b495b8f8ad01b2787333252e"
+        },
+        "date": 1796904802990,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "metrics/without_labels",
+            "value": 30.064,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_2_labels",
+            "value": 67.31,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_4_labels",
+            "value": 118.83,
             "unit": "ns/op"
           }
         ]
