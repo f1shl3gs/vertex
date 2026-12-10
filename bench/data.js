@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796905218574,
+  "lastUpdate": 1796905319529,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "288625d5df1131c25d1e98cc3fc20f3ef0e4faab",
-          "message": "Merge pull request #3000 from f1shl3gs/dependabot/cargo/libc-0.2.189\n\nchore(deps): bump libc from 0.2.186 to 0.2.189",
-          "timestamp": "2026-07-24T12:45:11+08:00",
-          "tree_id": "0726b68f87bb56dfb1bff4adedc1dcafbf9f5461",
-          "url": "https://github.com/f1shl3gs/vertex/commit/288625d5df1131c25d1e98cc3fc20f3ef0e4faab"
-        },
-        "date": 1784868949608,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 556,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41937.2,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "fca6aef24b2565c079a0af773915908a9da49cb1",
           "message": "Merge pull request #2998 from f1shl3gs/dependabot/cargo/glob-0.3.4\n\nchore(deps): bump glob from 0.3.3 to 0.3.4",
           "timestamp": "2026-07-24T12:45:44+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 42038.6,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cafe3f5df2248073b495b8f8ad01b2787333252e",
+          "message": "Merge pull request #3107 from f1shl3gs/dependabot/cargo/memchr-2.8.4\n\nchore(deps): bump memchr from 2.8.3 to 2.8.4",
+          "timestamp": "2026-12-10T20:10:47+08:00",
+          "tree_id": "dc7826bef3e5a17c05202267ca952c62743db8db",
+          "url": "https://github.com/f1shl3gs/vertex/commit/cafe3f5df2248073b495b8f8ad01b2787333252e"
+        },
+        "date": 1796905295865,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 562,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 42034.7,
             "unit": "KiB"
           }
         ]
