@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796904747932,
+  "lastUpdate": 1796904766279,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b0ccc4b00de2b40111f9df24c543bdb5d21ea12a",
-          "message": "Merge pull request #2979 from f1shl3gs/misc/update_deps\n\nmisc: update deps",
-          "timestamp": "2026-07-20T01:27:08+08:00",
-          "tree_id": "8ca1a4dcedb3738f1a16ef1af7db27da6463ce95",
-          "url": "https://github.com/f1shl3gs/vertex/commit/b0ccc4b00de2b40111f9df24c543bdb5d21ea12a"
-        },
-        "date": 1784482163634,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 14.71,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 114.83,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 214.75,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 475.66,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "6f68b0a76229ab739703a3d0de9109d01dbf1734",
           "message": "Merge pull request #2990 from f1shl3gs/deps/update\n\ndpes: update",
           "timestamp": "2026-07-20T22:02:50+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 479.34,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "556241b63c01301d82ae1583c3a899c4969e4386",
+          "message": "Merge pull request #3106 from f1shl3gs/dependabot/cargo/serde_json-1.0.156\n\nchore(deps): bump serde_json from 1.0.154 to 1.0.156",
+          "timestamp": "2026-12-10T20:09:33+08:00",
+          "tree_id": "0513e0865d4a930252bec64e008431d51f80582c",
+          "url": "https://github.com/f1shl3gs/vertex/commit/556241b63c01301d82ae1583c3a899c4969e4386"
+        },
+        "date": 1796904748317,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 15.711,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 114.45,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 234.74,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 496.31,
             "unit": "ns/op"
           }
         ]
