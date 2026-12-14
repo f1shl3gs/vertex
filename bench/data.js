@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797275551311,
+  "lastUpdate": 1797275633950,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "e06ee164e4510c0c65c9f0e5ebad04c69655b23b",
-          "message": "Merge pull request #2999 from f1shl3gs/dependabot/github_actions/actions/labeler-7\n\nchore(ci): bump actions/labeler from 6 to 7",
-          "timestamp": "2026-07-24T12:46:01+08:00",
-          "tree_id": "3f93adc2b2ede7fe038d66246d94d5eedfcb9fdf",
-          "url": "https://github.com/f1shl3gs/vertex/commit/e06ee164e4510c0c65c9f0e5ebad04c69655b23b"
-        },
-        "date": 1784869108723,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 588,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41945.3,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "63bd33266da47e3011f421439f5c3713cb000b27",
           "message": "Merge pull request #3003 from f1shl3gs/cargo/upgrade\n\ncargo: upgrade",
           "timestamp": "2026-07-24T15:57:04+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 42027,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f440d492167bda55298daafaf4da8f9c481a7051",
+          "message": "Merge pull request #3108 from f1shl3gs/dependabot/cargo/serde_json-1.0.157\n\nchore(deps): bump serde_json from 1.0.156 to 1.0.157",
+          "timestamp": "2026-12-15T03:02:57+08:00",
+          "tree_id": "0e0136e3fbf2905fbc6c7130808315780f8bae12",
+          "url": "https://github.com/f1shl3gs/vertex/commit/f440d492167bda55298daafaf4da8f9c481a7051"
+        },
+        "date": 1797275610572,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 540,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 42029.4,
             "unit": "KiB"
           }
         ]
