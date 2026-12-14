@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797275313653,
+  "lastUpdate": 1797275327289,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "8823fbc19cc70b474ab20c7c1bf462bf57e95681",
-          "message": "Merge pull request #2991 from f1shl3gs/deps/update_syn_to_3.0.2\n\ndeps: bump syn to 3.0.2",
-          "timestamp": "2026-07-20T22:19:49+08:00",
-          "tree_id": "413ea55e3531c78ff199183266b1ff9eef2775dc",
-          "url": "https://github.com/f1shl3gs/vertex/commit/8823fbc19cc70b474ab20c7c1bf462bf57e95681"
-        },
-        "date": 1784557835818,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7438500,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 931310,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 54.411,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "5e1271f5241b7b3946c0e8fe4f45802bc8c638b4",
           "message": "Merge pull request #2992 from f1shl3gs/deps/bump_hyper_to_1.11.0\n\ndeps: bump hyper to 1.11.0",
           "timestamp": "2026-07-20T22:39:38+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 54.248,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0641afd59be5a00cb00bede279f52abe59b122fd",
+          "message": "Merge pull request #3109 from f1shl3gs/dependabot/cargo/hyper-1.13.1\n\nchore(deps): bump hyper from 1.13.0 to 1.13.1",
+          "timestamp": "2026-12-15T02:59:24+08:00",
+          "tree_id": "65b9d0e63922652b1db807401cc6e094420ed850",
+          "url": "https://github.com/f1shl3gs/vertex/commit/0641afd59be5a00cb00bede279f52abe59b122fd"
+        },
+        "date": 1797275309612,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5173000,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 359080,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 39.886,
             "unit": "ns/op"
           }
         ]
