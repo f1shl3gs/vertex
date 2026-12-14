@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797275327289,
+  "lastUpdate": 1797275551311,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "5e1271f5241b7b3946c0e8fe4f45802bc8c638b4",
-          "message": "Merge pull request #2992 from f1shl3gs/deps/bump_hyper_to_1.11.0\n\ndeps: bump hyper to 1.11.0",
-          "timestamp": "2026-07-20T22:39:38+08:00",
-          "tree_id": "619b3e309d499c70ca1e6076a8de4d4a3380556c",
-          "url": "https://github.com/f1shl3gs/vertex/commit/5e1271f5241b7b3946c0e8fe4f45802bc8c638b4"
-        },
-        "date": 1784558979220,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7222100,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 773610,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 52.401,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "8b170411d8035f65120049babe20a36e4e576d51",
           "message": "Merge pull request #2993 from f1shl3gs/cargo/update\n\nmisc: cargo update",
           "timestamp": "2026-07-20T22:52:06+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 39.886,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f440d492167bda55298daafaf4da8f9c481a7051",
+          "message": "Merge pull request #3108 from f1shl3gs/dependabot/cargo/serde_json-1.0.157\n\nchore(deps): bump serde_json from 1.0.156 to 1.0.157",
+          "timestamp": "2026-12-15T03:02:57+08:00",
+          "tree_id": "0e0136e3fbf2905fbc6c7130808315780f8bae12",
+          "url": "https://github.com/f1shl3gs/vertex/commit/f440d492167bda55298daafaf4da8f9c481a7051"
+        },
+        "date": 1797275532645,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5246000,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 333550,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 39.252,
             "unit": "ns/op"
           }
         ]
