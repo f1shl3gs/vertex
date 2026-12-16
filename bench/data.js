@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797406018744,
+  "lastUpdate": 1797412279680,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "288625d5df1131c25d1e98cc3fc20f3ef0e4faab",
-          "message": "Merge pull request #3000 from f1shl3gs/dependabot/cargo/libc-0.2.189\n\nchore(deps): bump libc from 0.2.186 to 0.2.189",
-          "timestamp": "2026-07-24T12:45:11+08:00",
-          "tree_id": "0726b68f87bb56dfb1bff4adedc1dcafbf9f5461",
-          "url": "https://github.com/f1shl3gs/vertex/commit/288625d5df1131c25d1e98cc3fc20f3ef0e4faab"
-        },
-        "date": 1784868512237,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 382720,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 390590,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6f8e79ee2f42bb1cecb0730046cfce40e814928c",
+          "message": "Merge pull request #3118 from f1shl3gs/dependabot/cargo/socket2-0.6.7\n\nchore(deps): bump socket2 from 0.6.5 to 0.6.7",
+          "timestamp": "2026-12-16T17:08:26+08:00",
+          "tree_id": "2e3265f03917d2256212be3f7daeece3ec723b60",
+          "url": "https://github.com/f1shl3gs/vertex/commit/6f8e79ee2f42bb1cecb0730046cfce40e814928c"
+        },
+        "date": 1797412260549,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 385380,
             "unit": "ns/op"
           }
         ]
