@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797412330113,
+  "lastUpdate": 1797412344235,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "fca6aef24b2565c079a0af773915908a9da49cb1",
-          "message": "Merge pull request #2998 from f1shl3gs/dependabot/cargo/glob-0.3.4\n\nchore(deps): bump glob from 0.3.3 to 0.3.4",
-          "timestamp": "2026-07-24T12:45:44+08:00",
-          "tree_id": "0fb230fcbdaecada1635ac8d2703dd45e4e24e01",
-          "url": "https://github.com/f1shl3gs/vertex/commit/fca6aef24b2565c079a0af773915908a9da49cb1"
-        },
-        "date": 1784868598304,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 24.07,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 180.04,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 355.27,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 724.86,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "63bd33266da47e3011f421439f5c3713cb000b27",
           "message": "Merge pull request #3003 from f1shl3gs/cargo/upgrade\n\ncargo: upgrade",
           "timestamp": "2026-07-24T15:57:04+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 718.45,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c355aaa8c5ab4ee40b8bbf0ff66fba040d87aa7a",
+          "message": "Merge pull request #3113 from f1shl3gs/dependabot/cargo/chrono-0.4.46\n\nchore(deps): bump chrono from 0.4.45 to 0.4.46",
+          "timestamp": "2026-12-16T17:10:02+08:00",
+          "tree_id": "81b69e31a6c3378d6b2f6f78c29193bb7a78eb0b",
+          "url": "https://github.com/f1shl3gs/vertex/commit/c355aaa8c5ab4ee40b8bbf0ff66fba040d87aa7a"
+        },
+        "date": 1797412329575,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 13.397,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 102.24,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 192.71,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 411.31,
             "unit": "ns/op"
           }
         ]
