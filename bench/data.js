@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405733326,
+  "lastUpdate": 1797405748212,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "63bd33266da47e3011f421439f5c3713cb000b27",
-          "message": "Merge pull request #3003 from f1shl3gs/cargo/upgrade\n\ncargo: upgrade",
-          "timestamp": "2026-07-24T15:57:04+08:00",
-          "tree_id": "b75f86aff601938167866d2f78a1103cac4f77b9",
-          "url": "https://github.com/f1shl3gs/vertex/commit/63bd33266da47e3011f421439f5c3713cb000b27"
-        },
-        "date": 1784880363068,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 473,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41951.2,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "34edb54c6578688829676904ddf4c0ce33f13841",
           "message": "Merge pull request #3004 from f1shl3gs/cargo/update\n\ncargo: update",
           "timestamp": "2026-07-24T16:50:56+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 42029.4,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "30b8ea5101b0d300015255d0d5802a965d84f947",
+          "message": "Merge pull request #3120 from f1shl3gs/dependabot/cargo/tokio-1.54.2\n\nchore(deps): bump tokio from 1.54.1 to 1.54.2",
+          "timestamp": "2026-12-16T15:12:54+08:00",
+          "tree_id": "d62f6e87d9b089a806d5887a7215c2b5f4e3590f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/30b8ea5101b0d300015255d0d5802a965d84f947"
+        },
+        "date": 1797405729953,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 450,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41882.5,
             "unit": "KiB"
           }
         ]
