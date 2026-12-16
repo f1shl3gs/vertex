@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405782356,
+  "lastUpdate": 1797405811216,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "34edb54c6578688829676904ddf4c0ce33f13841",
-          "message": "Merge pull request #3004 from f1shl3gs/cargo/update\n\ncargo: update",
-          "timestamp": "2026-07-24T16:50:56+08:00",
-          "tree_id": "1c5741351a2b9018acee30104809fbeefad787fe",
-          "url": "https://github.com/f1shl3gs/vertex/commit/34edb54c6578688829676904ddf4c0ce33f13841"
-        },
-        "date": 1784883686690,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 558,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41953.2,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "c5752797c944c181c6dedf4e5fe20ed4169146dd",
           "message": "Merge pull request #3005 from f1shl3gs/dependabot/cargo/pem-4.0.0\n\nchore(deps): bump pem from 3.0.6 to 4.0.0",
           "timestamp": "2026-07-29T21:19:52+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41882.5,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b3ee5eb647c25aa739f8935b076954ba46e31fbd",
+          "message": "Merge pull request #3119 from f1shl3gs/dependabot/cargo/indexmap-2.15.0\n\nchore(deps): bump indexmap from 2.14.2 to 2.15.0",
+          "timestamp": "2026-12-16T15:13:28+08:00",
+          "tree_id": "a2d2a38e9ad89cda17d3e708b5e55de64ec1a196",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b3ee5eb647c25aa739f8935b076954ba46e31fbd"
+        },
+        "date": 1797405791472,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 507,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41872.7,
             "unit": "KiB"
           }
         ]
