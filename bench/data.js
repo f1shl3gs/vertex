@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797423302463,
+  "lastUpdate": 1797423318565,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "dfc62ca0fc377078a5a79063fe1768a55ef15f7a",
-          "message": "Merge pull request #3011 from f1shl3gs/dependabot/github_actions/docker/login-action-4.5.2\n\nchore(ci): bump docker/login-action from 4 to 4.5.2",
-          "timestamp": "2026-08-01T17:23:27+08:00",
-          "tree_id": "2b8cac767077561953c201e2d2c16162e3887513",
-          "url": "https://github.com/f1shl3gs/vertex/commit/dfc62ca0fc377078a5a79063fe1768a55ef15f7a"
-        },
-        "date": 1785576887022,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 598,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42007,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "f92faa887da696a094867eaa8f3c60731d8f0e92",
           "message": "Merge pull request #3012 from f1shl3gs/dependabot/github_actions/docker/login-action-4.6.0\n\nchore(ci): bump docker/login-action from 4.5.2 to 4.6.0",
           "timestamp": "2026-08-04T09:49:05+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41880.7,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "125b8a9437586d8957101b59b3a312e5936ed5cd",
+          "message": "Merge pull request #3112 from f1shl3gs/dependabot/cargo/tracing-core-0.1.37\n\nchore(deps): bump tracing-core from 0.1.36 to 0.1.37",
+          "timestamp": "2026-12-16T20:03:44+08:00",
+          "tree_id": "cd05d156a6dcd3276c48cff6a1a77a1221380014",
+          "url": "https://github.com/f1shl3gs/vertex/commit/125b8a9437586d8957101b59b3a312e5936ed5cd"
+        },
+        "date": 1797423292546,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 574,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41918.2,
             "unit": "KiB"
           }
         ]
