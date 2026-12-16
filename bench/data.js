@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797275633950,
+  "lastUpdate": 1797405342308,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "8b170411d8035f65120049babe20a36e4e576d51",
-          "message": "Merge pull request #2993 from f1shl3gs/cargo/update\n\nmisc: cargo update",
-          "timestamp": "2026-07-20T22:52:06+08:00",
-          "tree_id": "8e17f6c937d54853d117671ff6e093b462d30103",
-          "url": "https://github.com/f1shl3gs/vertex/commit/8b170411d8035f65120049babe20a36e4e576d51"
-        },
-        "date": 1784559273803,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 22.484,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 177.21,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 355.76,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 723.16,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "ee97a5d92a7b6799ce7cccd049ab0ae9c721c104",
           "message": "Merge pull request #2994 from f1shl3gs/dependabot/cargo/tokio-1.53.1\n\nchore(deps): bump tokio from 1.53.0 to 1.53.1",
           "timestamp": "2026-07-21T21:29:48+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 699.36,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b3ee5eb647c25aa739f8935b076954ba46e31fbd",
+          "message": "Merge pull request #3119 from f1shl3gs/dependabot/cargo/indexmap-2.15.0\n\nchore(deps): bump indexmap from 2.14.2 to 2.15.0",
+          "timestamp": "2026-12-16T15:13:28+08:00",
+          "tree_id": "a2d2a38e9ad89cda17d3e708b5e55de64ec1a196",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b3ee5eb647c25aa739f8935b076954ba46e31fbd"
+        },
+        "date": 1797405327539,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 13.132,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 97.081,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 190.66,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 409.45,
             "unit": "ns/op"
           }
         ]
