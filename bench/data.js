@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797412681171,
+  "lastUpdate": 1797412686911,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "288625d5df1131c25d1e98cc3fc20f3ef0e4faab",
-          "message": "Merge pull request #3000 from f1shl3gs/dependabot/cargo/libc-0.2.189\n\nchore(deps): bump libc from 0.2.186 to 0.2.189",
-          "timestamp": "2026-07-24T12:45:11+08:00",
-          "tree_id": "0726b68f87bb56dfb1bff4adedc1dcafbf9f5461",
-          "url": "https://github.com/f1shl3gs/vertex/commit/288625d5df1131c25d1e98cc3fc20f3ef0e4faab"
-        },
-        "date": 1784869055763,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7465200,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 905070,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 53.628,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "fca6aef24b2565c079a0af773915908a9da49cb1",
           "message": "Merge pull request #2998 from f1shl3gs/dependabot/cargo/glob-0.3.4\n\nchore(deps): bump glob from 0.3.3 to 0.3.4",
           "timestamp": "2026-07-24T12:45:44+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 48.36,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6f8e79ee2f42bb1cecb0730046cfce40e814928c",
+          "message": "Merge pull request #3118 from f1shl3gs/dependabot/cargo/socket2-0.6.7\n\nchore(deps): bump socket2 from 0.6.5 to 0.6.7",
+          "timestamp": "2026-12-16T17:08:26+08:00",
+          "tree_id": "2e3265f03917d2256212be3f7daeece3ec723b60",
+          "url": "https://github.com/f1shl3gs/vertex/commit/6f8e79ee2f42bb1cecb0730046cfce40e814928c"
+        },
+        "date": 1797412669006,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5125500,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 322490,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 39.075,
             "unit": "ns/op"
           }
         ]
