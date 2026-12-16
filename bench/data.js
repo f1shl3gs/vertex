@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405616726,
+  "lastUpdate": 1797405624366,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "1a2b25dc5b7421e5a6c47397a7dd2e52dbb23d92",
-          "message": "Merge pull request #2997 from f1shl3gs/dependabot/cargo/tokio-util-0.7.19\n\nchore(deps): bump tokio-util from 0.7.18 to 0.7.19",
-          "timestamp": "2026-07-24T12:44:06+08:00",
-          "tree_id": "53936e99f8b0864c108754c0f542196bb32f9e2e",
-          "url": "https://github.com/f1shl3gs/vertex/commit/1a2b25dc5b7421e5a6c47397a7dd2e52dbb23d92"
-        },
-        "date": 1784868401538,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 22.322,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 168.46,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 325.29,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 690.34,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "288625d5df1131c25d1e98cc3fc20f3ef0e4faab",
           "message": "Merge pull request #3000 from f1shl3gs/dependabot/cargo/libc-0.2.189\n\nchore(deps): bump libc from 0.2.186 to 0.2.189",
           "timestamp": "2026-07-24T12:45:11+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 460.23,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5a4c8d78c6729932564d92b744bff282132ac720",
+          "message": "Merge pull request #3111 from f1shl3gs/dependabot/cargo/serde-1.0.230\n\nchore(deps): bump serde from 1.0.229 to 1.0.230",
+          "timestamp": "2026-12-16T15:14:55+08:00",
+          "tree_id": "b7c0ca47deb428fca02c0a7cd1c145b8f9ffe535",
+          "url": "https://github.com/f1shl3gs/vertex/commit/5a4c8d78c6729932564d92b744bff282132ac720"
+        },
+        "date": 1797405608962,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 14.28,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 104.79,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 207.58,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 425.82,
             "unit": "ns/op"
           }
         ]
