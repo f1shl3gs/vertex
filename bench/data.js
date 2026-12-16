@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797406014151,
+  "lastUpdate": 1797406016693,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "3e50a46c2ceba53262b9221928e93b389c1234f6",
-          "message": "Merge pull request #3002 from f1shl3gs/dependabot/cargo/tokio-stream-0.1.19\n\nchore(deps): bump tokio-stream from 0.1.18 to 0.1.19",
-          "timestamp": "2026-07-24T12:44:23+08:00",
-          "tree_id": "6588a3e5a3a01c20c05f284c917054c1d00c5de8",
-          "url": "https://github.com/f1shl3gs/vertex/commit/3e50a46c2ceba53262b9221928e93b389c1234f6"
-        },
-        "date": 1784868906206,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 11048000,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 460140,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 47.963,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "288625d5df1131c25d1e98cc3fc20f3ef0e4faab",
           "message": "Merge pull request #3000 from f1shl3gs/dependabot/cargo/libc-0.2.189\n\nchore(deps): bump libc from 0.2.186 to 0.2.189",
           "timestamp": "2026-07-24T12:45:11+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 38.905,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8580692fdf86e2b6221643e79b8d96c273f6f5a2",
+          "message": "Merge pull request #3114 from f1shl3gs/dependabot/cargo/rand-0.10.5\n\nchore(deps): bump rand from 0.10.4 to 0.10.5",
+          "timestamp": "2026-12-16T15:14:35+08:00",
+          "tree_id": "32ceaea6ead231234aac4c4913669abcc0ae8288",
+          "url": "https://github.com/f1shl3gs/vertex/commit/8580692fdf86e2b6221643e79b8d96c273f6f5a2"
+        },
+        "date": 1797405985782,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 8359400,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 465900,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 48.36,
             "unit": "ns/op"
           }
         ]
