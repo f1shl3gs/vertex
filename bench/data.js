@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797412763230,
+  "lastUpdate": 1797412780267,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "1de00fdf5b7a83cc7902f8b00ee21ab309550366",
-          "message": "Merge pull request #3010 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade",
-          "timestamp": "2026-07-30T15:16:58+08:00",
-          "tree_id": "20097050694072d4c8df8da612f6010df62f1b91",
-          "url": "https://github.com/f1shl3gs/vertex/commit/1de00fdf5b7a83cc7902f8b00ee21ab309550366"
-        },
-        "date": 1785396462565,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 561,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42007,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "dfc62ca0fc377078a5a79063fe1768a55ef15f7a",
           "message": "Merge pull request #3011 from f1shl3gs/dependabot/github_actions/docker/login-action-4.5.2\n\nchore(ci): bump docker/login-action from 4 to 4.5.2",
           "timestamp": "2026-08-01T17:23:27+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41882.8,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c355aaa8c5ab4ee40b8bbf0ff66fba040d87aa7a",
+          "message": "Merge pull request #3113 from f1shl3gs/dependabot/cargo/chrono-0.4.46\n\nchore(deps): bump chrono from 0.4.45 to 0.4.46",
+          "timestamp": "2026-12-16T17:10:02+08:00",
+          "tree_id": "81b69e31a6c3378d6b2f6f78c29193bb7a78eb0b",
+          "url": "https://github.com/f1shl3gs/vertex/commit/c355aaa8c5ab4ee40b8bbf0ff66fba040d87aa7a"
+        },
+        "date": 1797412762805,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 450,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41880.7,
             "unit": "KiB"
           }
         ]
