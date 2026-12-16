@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797412423469,
+  "lastUpdate": 1797412681171,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "577cdc4bef92ee6231723948628ea9c494ff8f75",
-          "message": "Merge pull request #3009 from f1shl3gs/cargo/update\n\nmisc: cargo update",
-          "timestamp": "2026-07-30T13:59:38+08:00",
-          "tree_id": "d7efcddcd3ab50511c29f2ee6ae384b6d0595004",
-          "url": "https://github.com/f1shl3gs/vertex/commit/577cdc4bef92ee6231723948628ea9c494ff8f75"
-        },
-        "date": 1785391804897,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 553,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42007,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "1de00fdf5b7a83cc7902f8b00ee21ab309550366",
           "message": "Merge pull request #3010 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade",
           "timestamp": "2026-07-30T15:16:58+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41892.1,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6f8e79ee2f42bb1cecb0730046cfce40e814928c",
+          "message": "Merge pull request #3118 from f1shl3gs/dependabot/cargo/socket2-0.6.7\n\nchore(deps): bump socket2 from 0.6.5 to 0.6.7",
+          "timestamp": "2026-12-16T17:08:26+08:00",
+          "tree_id": "2e3265f03917d2256212be3f7daeece3ec723b60",
+          "url": "https://github.com/f1shl3gs/vertex/commit/6f8e79ee2f42bb1cecb0730046cfce40e814928c"
+        },
+        "date": 1797412662726,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 458,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41882.8,
             "unit": "KiB"
           }
         ]
