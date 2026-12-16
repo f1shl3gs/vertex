@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797422800190,
+  "lastUpdate": 1797422835467,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -6820,70 +6820,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "63bd33266da47e3011f421439f5c3713cb000b27",
-          "message": "Merge pull request #3003 from f1shl3gs/cargo/upgrade\n\ncargo: upgrade",
-          "timestamp": "2026-07-24T15:57:04+08:00",
-          "tree_id": "b75f86aff601938167866d2f78a1103cac4f77b9",
-          "url": "https://github.com/f1shl3gs/vertex/commit/63bd33266da47e3011f421439f5c3713cb000b27"
-        },
-        "date": 1784880010585,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tracing-limit/none/1",
-            "value": 146.65,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/none/100",
-            "value": 14502,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/none/500",
-            "value": 73358,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/none/1000",
-            "value": 144560,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/5s/1",
-            "value": 95.512,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/5s/100",
-            "value": 9523.7,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/5s/500",
-            "value": 47577,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tracing-limit/5s/1000",
-            "value": 95142,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "34edb54c6578688829676904ddf4c0ce33f13841",
           "message": "Merge pull request #3004 from f1shl3gs/cargo/update\n\ncargo: update",
           "timestamp": "2026-07-24T16:50:56+08:00",
@@ -13203,6 +13139,70 @@ window.BENCHMARK_DATA = {
           {
             "name": "tracing-limit/5s/1000",
             "value": 102130,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "125b8a9437586d8957101b59b3a312e5936ed5cd",
+          "message": "Merge pull request #3112 from f1shl3gs/dependabot/cargo/tracing-core-0.1.37\n\nchore(deps): bump tracing-core from 0.1.36 to 0.1.37",
+          "timestamp": "2026-12-16T20:03:44+08:00",
+          "tree_id": "cd05d156a6dcd3276c48cff6a1a77a1221380014",
+          "url": "https://github.com/f1shl3gs/vertex/commit/125b8a9437586d8957101b59b3a312e5936ed5cd"
+        },
+        "date": 1797422815528,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tracing-limit/none/1",
+            "value": 144.07,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/none/100",
+            "value": 14401,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/none/500",
+            "value": 72783,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/none/1000",
+            "value": 146080,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/5s/1",
+            "value": 96.902,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/5s/100",
+            "value": 9800.4,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/5s/500",
+            "value": 49081,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tracing-limit/5s/1000",
+            "value": 97337,
             "unit": "ns/op"
           }
         ]
