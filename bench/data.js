@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405827922,
+  "lastUpdate": 1797405940016,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "13863f899211b22791131ba1eeae67c76e535766",
-          "message": "Merge pull request #3006 from f1shl3gs/dependabot/cargo/http-1.5.0\n\nchore(deps): bump http from 1.4.2 to 1.5.0",
-          "timestamp": "2026-07-30T04:14:06+08:00",
-          "tree_id": "d8145d481a4af05626973d08a1f3ff742616019a",
-          "url": "https://github.com/f1shl3gs/vertex/commit/13863f899211b22791131ba1eeae67c76e535766"
-        },
-        "date": 1785356705641,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 577,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41991.5,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "f6dbfde100a46366a5604e40a6f138a493ee515a",
           "message": "Merge pull request #3007 from f1shl3gs/dependabot/cargo/rustls-0.23.43\n\nchore(deps): bump rustls from 0.23.42 to 0.23.43",
           "timestamp": "2026-07-30T04:15:12+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41898.8,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "38d88ab0c6d05b02ab7bd181cae3785f5b8da6d1",
+          "message": "Merge pull request #3110 from f1shl3gs/dependabot/cargo/tonic-b7085c42db\n\nchore(deps): bump the tonic group with 4 updates",
+          "timestamp": "2026-12-16T15:15:14+08:00",
+          "tree_id": "712947e2c47579aad69481a4bbb0d5093de51502",
+          "url": "https://github.com/f1shl3gs/vertex/commit/38d88ab0c6d05b02ab7bd181cae3785f5b8da6d1"
+        },
+        "date": 1797405921664,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 454,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41882.8,
             "unit": "KiB"
           }
         ]
