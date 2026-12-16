@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405351044,
+  "lastUpdate": 1797405364356,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -2905,45 +2905,6 @@ window.BENCHMARK_DATA = {
       }
     ],
     "metrics": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "ee97a5d92a7b6799ce7cccd049ab0ae9c721c104",
-          "message": "Merge pull request #2994 from f1shl3gs/dependabot/cargo/tokio-1.53.1\n\nchore(deps): bump tokio from 1.53.0 to 1.53.1",
-          "timestamp": "2026-07-21T21:29:48+08:00",
-          "tree_id": "24b1fca8f1485fbb72e1426e972d459a95a0b6f1",
-          "url": "https://github.com/f1shl3gs/vertex/commit/ee97a5d92a7b6799ce7cccd049ab0ae9c721c104"
-        },
-        "date": 1784640738403,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "metrics/without_labels",
-            "value": 15.277,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_2_labels",
-            "value": 87.566,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_4_labels",
-            "value": 167.4,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -6801,6 +6762,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "metrics/with_4_labels",
             "value": 125.27,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "30b8ea5101b0d300015255d0d5802a965d84f947",
+          "message": "Merge pull request #3120 from f1shl3gs/dependabot/cargo/tokio-1.54.2\n\nchore(deps): bump tokio from 1.54.1 to 1.54.2",
+          "timestamp": "2026-12-16T15:12:54+08:00",
+          "tree_id": "d62f6e87d9b089a806d5887a7215c2b5f4e3590f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/30b8ea5101b0d300015255d0d5802a965d84f947"
+        },
+        "date": 1797405345875,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "metrics/without_labels",
+            "value": 29.918,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_2_labels",
+            "value": 67.106,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_4_labels",
+            "value": 117.94,
             "unit": "ns/op"
           }
         ]
