@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405346984,
+  "lastUpdate": 1797405349172,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "ee97a5d92a7b6799ce7cccd049ab0ae9c721c104",
-          "message": "Merge pull request #2994 from f1shl3gs/dependabot/cargo/tokio-1.53.1\n\nchore(deps): bump tokio from 1.53.0 to 1.53.1",
-          "timestamp": "2026-07-21T21:29:48+08:00",
-          "tree_id": "24b1fca8f1485fbb72e1426e972d459a95a0b6f1",
-          "url": "https://github.com/f1shl3gs/vertex/commit/ee97a5d92a7b6799ce7cccd049ab0ae9c721c104"
-        },
-        "date": 1784640717176,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 500660,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 388340,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b3ee5eb647c25aa739f8935b076954ba46e31fbd",
+          "message": "Merge pull request #3119 from f1shl3gs/dependabot/cargo/indexmap-2.15.0\n\nchore(deps): bump indexmap from 2.14.2 to 2.15.0",
+          "timestamp": "2026-12-16T15:13:28+08:00",
+          "tree_id": "a2d2a38e9ad89cda17d3e708b5e55de64ec1a196",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b3ee5eb647c25aa739f8935b076954ba46e31fbd"
+        },
+        "date": 1797405332143,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 369170,
             "unit": "ns/op"
           }
         ]
