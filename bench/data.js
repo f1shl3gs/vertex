@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405429048,
+  "lastUpdate": 1797405444301,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "472325afeb5d8d55e5fd2fafe19d0f685f5ea042",
-          "message": "Merge pull request #3001 from f1shl3gs/dependabot/cargo/syn-3.0.3\n\nchore(deps): bump syn from 3.0.2 to 3.0.3",
-          "timestamp": "2026-07-24T12:44:40+08:00",
-          "tree_id": "3d6221154d51b2648b3276695d7b354d9ce541dd",
-          "url": "https://github.com/f1shl3gs/vertex/commit/472325afeb5d8d55e5fd2fafe19d0f685f5ea042"
-        },
-        "date": 1784868401782,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 14.383,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 121.7,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 213.55,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 446.77,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "3e50a46c2ceba53262b9221928e93b389c1234f6",
           "message": "Merge pull request #3002 from f1shl3gs/dependabot/cargo/tokio-stream-0.1.19\n\nchore(deps): bump tokio-stream from 0.1.18 to 0.1.19",
           "timestamp": "2026-07-24T12:44:23+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 506.96,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "09d127bbfd7e7f2b8b70e24950ebfaab89556881",
+          "message": "Merge pull request #3117 from f1shl3gs/dependabot/cargo/hyper-util-0.1.22\n\nchore(deps): bump hyper-util from 0.1.21 to 0.1.22",
+          "timestamp": "2026-12-16T15:14:13+08:00",
+          "tree_id": "6af3e80a3ad704db5d0be6504ecdab59381dea77",
+          "url": "https://github.com/f1shl3gs/vertex/commit/09d127bbfd7e7f2b8b70e24950ebfaab89556881"
+        },
+        "date": 1797405424679,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 15.76,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 116.74,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 241.84,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 501.13,
             "unit": "ns/op"
           }
         ]
