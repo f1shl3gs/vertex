@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797405474089,
+  "lastUpdate": 1797405515595,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "3e50a46c2ceba53262b9221928e93b389c1234f6",
-          "message": "Merge pull request #3002 from f1shl3gs/dependabot/cargo/tokio-stream-0.1.19\n\nchore(deps): bump tokio-stream from 0.1.18 to 0.1.19",
-          "timestamp": "2026-07-24T12:44:23+08:00",
-          "tree_id": "6588a3e5a3a01c20c05f284c917054c1d00c5de8",
-          "url": "https://github.com/f1shl3gs/vertex/commit/3e50a46c2ceba53262b9221928e93b389c1234f6"
-        },
-        "date": 1784868379930,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 383360,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 264430,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8580692fdf86e2b6221643e79b8d96c273f6f5a2",
+          "message": "Merge pull request #3114 from f1shl3gs/dependabot/cargo/rand-0.10.5\n\nchore(deps): bump rand from 0.10.4 to 0.10.5",
+          "timestamp": "2026-12-16T15:14:35+08:00",
+          "tree_id": "32ceaea6ead231234aac4c4913669abcc0ae8288",
+          "url": "https://github.com/f1shl3gs/vertex/commit/8580692fdf86e2b6221643e79b8d96c273f6f5a2"
+        },
+        "date": 1797405497397,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 381290,
             "unit": "ns/op"
           }
         ]
