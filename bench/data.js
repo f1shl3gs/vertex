@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797568418549,
+  "lastUpdate": 1797568436519,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -2905,45 +2905,6 @@ window.BENCHMARK_DATA = {
       }
     ],
     "metrics": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "34edb54c6578688829676904ddf4c0ce33f13841",
-          "message": "Merge pull request #3004 from f1shl3gs/cargo/update\n\ncargo: update",
-          "timestamp": "2026-07-24T16:50:56+08:00",
-          "tree_id": "1c5741351a2b9018acee30104809fbeefad787fe",
-          "url": "https://github.com/f1shl3gs/vertex/commit/34edb54c6578688829676904ddf4c0ce33f13841"
-        },
-        "date": 1784883196400,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "metrics/without_labels",
-            "value": 13.1,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_2_labels",
-            "value": 67.715,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_4_labels",
-            "value": 127.09,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -6801,6 +6762,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "metrics/with_4_labels",
             "value": 99.76,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8302172762ab8d2a9314c199f5dfdd13de639846",
+          "message": "Merge pull request #3122 from f1shl3gs/dependabot/cargo/pem-4.0.1\n\nchore(deps): bump pem from 4.0.0 to 4.0.1",
+          "timestamp": "2026-12-18T12:31:26+08:00",
+          "tree_id": "c2836fa0974e43df4fe2b1aa8f8413ac829f3e40",
+          "url": "https://github.com/f1shl3gs/vertex/commit/8302172762ab8d2a9314c199f5dfdd13de639846"
+        },
+        "date": 1797568416780,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "metrics/without_labels",
+            "value": 13.136,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_2_labels",
+            "value": 68.135,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_4_labels",
+            "value": 131.6,
             "unit": "ns/op"
           }
         ]
