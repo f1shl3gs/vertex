@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797568891396,
+  "lastUpdate": 1797568973528,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "c5752797c944c181c6dedf4e5fe20ed4169146dd",
-          "message": "Merge pull request #3005 from f1shl3gs/dependabot/cargo/pem-4.0.0\n\nchore(deps): bump pem from 3.0.6 to 4.0.0",
-          "timestamp": "2026-07-29T21:19:52+08:00",
-          "tree_id": "99cfb53d418d8141b19930c866244f35c8fa037b",
-          "url": "https://github.com/f1shl3gs/vertex/commit/c5752797c944c181c6dedf4e5fe20ed4169146dd"
-        },
-        "date": 1785331842962,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7142100,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 902260,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 54.022,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "f6dbfde100a46366a5604e40a6f138a493ee515a",
           "message": "Merge pull request #3007 from f1shl3gs/dependabot/cargo/rustls-0.23.43\n\nchore(deps): bump rustls from 0.23.42 to 0.23.43",
           "timestamp": "2026-07-30T04:15:12+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 42.697,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d7e93e00a00e72363ee30e140afac922181bdd54",
+          "message": "Merge pull request #3121 from f1shl3gs/dependabot/cargo/httpdate-1.0.4\n\nchore(deps): bump httpdate from 1.0.3 to 1.0.4",
+          "timestamp": "2026-12-18T12:31:59+08:00",
+          "tree_id": "aa042acf206434cc8deb7d3bf315ccc019c1be22",
+          "url": "https://github.com/f1shl3gs/vertex/commit/d7e93e00a00e72363ee30e140afac922181bdd54"
+        },
+        "date": 1797568949434,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 7300700,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 835280,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 52.546,
             "unit": "ns/op"
           }
         ]
