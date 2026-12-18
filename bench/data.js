@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797568542889,
+  "lastUpdate": 1797568768468,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "f92faa887da696a094867eaa8f3c60731d8f0e92",
-          "message": "Merge pull request #3012 from f1shl3gs/dependabot/github_actions/docker/login-action-4.6.0\n\nchore(ci): bump docker/login-action from 4.5.2 to 4.6.0",
-          "timestamp": "2026-08-04T09:49:05+08:00",
-          "tree_id": "8b3f056881656d0230b514a452c3d7142de1dbaf",
-          "url": "https://github.com/f1shl3gs/vertex/commit/f92faa887da696a094867eaa8f3c60731d8f0e92"
-        },
-        "date": 1785808786883,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 561,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42007,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "c964c23a7dcb349bd432d9f2e54efe0cc2dc917c",
           "message": "Merge pull request #3013 from f1shl3gs/misc/remove_unused_deps\n\nmisc: remove unused deps",
           "timestamp": "2026-08-04T20:11:08+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41918.2,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8302172762ab8d2a9314c199f5dfdd13de639846",
+          "message": "Merge pull request #3122 from f1shl3gs/dependabot/cargo/pem-4.0.1\n\nchore(deps): bump pem from 4.0.0 to 4.0.1",
+          "timestamp": "2026-12-18T12:31:26+08:00",
+          "tree_id": "c2836fa0974e43df4fe2b1aa8f8413ac829f3e40",
+          "url": "https://github.com/f1shl3gs/vertex/commit/8302172762ab8d2a9314c199f5dfdd13de639846"
+        },
+        "date": 1797568754317,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 405,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41915.7,
             "unit": "KiB"
           }
         ]
