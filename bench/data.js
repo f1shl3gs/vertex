@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797662015200,
+  "lastUpdate": 1797662207792,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b83dd8b533e92ce8d13b6c51ac23906896000eb5",
-          "message": "Merge pull request #3017 from f1shl3gs/deps/thiserror_2.0.20\n\ndeps: bump thiserror to 2.0.20",
-          "timestamp": "2026-08-10T20:23:50+08:00",
-          "tree_id": "2f9e8713ea35737e443d514f58ab564be858ea1e",
-          "url": "https://github.com/f1shl3gs/vertex/commit/b83dd8b533e92ce8d13b6c51ac23906896000eb5"
-        },
-        "date": 1786365289799,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 579,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41999.2,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "9067dda74e7de50409c8224fb49133ba020842de",
           "message": "Merge pull request #3016 from f1shl3gs/deps/async-trait_0.1.92\n\ndeps: bump async-trait to 0.1.92",
           "timestamp": "2026-08-10T20:25:47+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41926.5,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b2221f548a9cab464a5d9710c5581518ec62a2f7",
+          "message": "Merge pull request #3123 from f1shl3gs/dependabot/cargo/tracing-0.1.45\n\nchore(deps): bump tracing from 0.1.44 to 0.1.45",
+          "timestamp": "2026-12-19T14:26:00+08:00",
+          "tree_id": "92a98a4186c5bf894e08ce12026c906753868d8a",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b2221f548a9cab464a5d9710c5581518ec62a2f7"
+        },
+        "date": 1797662177782,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 540,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41959.1,
             "unit": "KiB"
           }
         ]
