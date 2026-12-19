@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797662207792,
+  "lastUpdate": 1797662533996,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "e3f38f1af5f16bf7397fd3e255387a7dcf60e7e5",
-          "message": "Merge pull request #3008 from f1shl3gs/misc/typo\n\nmisc: fix typo",
-          "timestamp": "2026-07-30T10:42:06+08:00",
-          "tree_id": "e04dfcd8136f0a0b965a44d2a2f187811c5eedf2",
-          "url": "https://github.com/f1shl3gs/vertex/commit/e3f38f1af5f16bf7397fd3e255387a7dcf60e7e5"
-        },
-        "date": 1785379437989,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 528890,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 385760,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e645966b343d133b6ede0dd5417dc0a05a1f73ba",
+          "message": "Merge pull request #3125 from f1shl3gs/dependabot/cargo/hyper-rustls-0.27.11\n\nchore(deps): bump hyper-rustls from 0.27.10 to 0.27.11",
+          "timestamp": "2026-12-19T14:40:29+08:00",
+          "tree_id": "098d5f1c8ca82111c828e03d7f13558e60fd7fb9",
+          "url": "https://github.com/f1shl3gs/vertex/commit/e645966b343d133b6ede0dd5417dc0a05a1f73ba"
+        },
+        "date": 1797662520263,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 244140,
             "unit": "ns/op"
           }
         ]
