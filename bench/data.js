@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797663084451,
+  "lastUpdate": 1797663121257,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "9067dda74e7de50409c8224fb49133ba020842de",
-          "message": "Merge pull request #3016 from f1shl3gs/deps/async-trait_0.1.92\n\ndeps: bump async-trait to 0.1.92",
-          "timestamp": "2026-08-10T20:25:47+08:00",
-          "tree_id": "870afc8675783397556af22c4cfa2aef4afd18a7",
-          "url": "https://github.com/f1shl3gs/vertex/commit/9067dda74e7de50409c8224fb49133ba020842de"
-        },
-        "date": 1786365408382,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 585,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42007,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc",
           "message": "Merge pull request #3018 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade incompatible",
           "timestamp": "2026-08-14T12:37:57+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41959.1,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e645966b343d133b6ede0dd5417dc0a05a1f73ba",
+          "message": "Merge pull request #3125 from f1shl3gs/dependabot/cargo/hyper-rustls-0.27.11\n\nchore(deps): bump hyper-rustls from 0.27.10 to 0.27.11",
+          "timestamp": "2026-12-19T14:40:29+08:00",
+          "tree_id": "098d5f1c8ca82111c828e03d7f13558e60fd7fb9",
+          "url": "https://github.com/f1shl3gs/vertex/commit/e645966b343d133b6ede0dd5417dc0a05a1f73ba"
+        },
+        "date": 1797663094965,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 582,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41956.7,
             "unit": "KiB"
           }
         ]
