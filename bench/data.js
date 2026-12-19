@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797661723505,
+  "lastUpdate": 1797661740295,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "f6dbfde100a46366a5604e40a6f138a493ee515a",
-          "message": "Merge pull request #3007 from f1shl3gs/dependabot/cargo/rustls-0.23.43\n\nchore(deps): bump rustls from 0.23.42 to 0.23.43",
-          "timestamp": "2026-07-30T04:15:12+08:00",
-          "tree_id": "e6209d8e48831d8252a307b1de662ea73350e363",
-          "url": "https://github.com/f1shl3gs/vertex/commit/f6dbfde100a46366a5604e40a6f138a493ee515a"
-        },
-        "date": 1785356270555,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 21.927,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 182.35,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 349.83,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 725.04,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "e3f38f1af5f16bf7397fd3e255387a7dcf60e7e5",
           "message": "Merge pull request #3008 from f1shl3gs/misc/typo\n\nmisc: fix typo",
           "timestamp": "2026-07-30T10:42:06+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 622.73,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b2221f548a9cab464a5d9710c5581518ec62a2f7",
+          "message": "Merge pull request #3123 from f1shl3gs/dependabot/cargo/tracing-0.1.45\n\nchore(deps): bump tracing from 0.1.44 to 0.1.45",
+          "timestamp": "2026-12-19T14:26:00+08:00",
+          "tree_id": "92a98a4186c5bf894e08ce12026c906753868d8a",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b2221f548a9cab464a5d9710c5581518ec62a2f7"
+        },
+        "date": 1797661722032,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 15.824,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 114.21,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 223.05,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 487.48,
             "unit": "ns/op"
           }
         ]
