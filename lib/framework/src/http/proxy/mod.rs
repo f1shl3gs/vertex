@@ -19,6 +19,7 @@ use hyper_rustls::ConfigBuilderExt;
 use hyper_util::rt::TokioIo;
 use ipnet::IpNet;
 use rustls::ClientConfig;
+use rustls::crypto::CryptoProvider;
 use rustls::pki_types::ServerName;
 use serde::de::{SeqAccess, Visitor};
 use serde::ser::SerializeSeq;
@@ -337,7 +338,12 @@ pub struct ProxyConnector<C> {
 impl<C> ProxyConnector<C> {
     /// Create a new secured Proxies
     pub fn new(connector: C) -> Result<Self, Error> {
-        let config = ClientConfig::builder()
+        let provider = CryptoProvider::get_default()
+            .expect("default CryptoProvider not defined")
+            .clone();
+        let config = ClientConfig::builder_with_provider(provider)
+            .with_safe_default_protocol_versions()
+            .unwrap()
             .with_native_roots()?
             .with_no_client_auth();
 
