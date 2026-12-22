@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797914234187,
+  "lastUpdate": 1797914270293,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "921dcde50b1e17cde0db02cdf8d285cc83bc873a",
-          "message": "Merge pull request #3019 from f1shl3gs/extensions/heartbeat\n\nextensions: add a simple heartbeat extension",
-          "timestamp": "2026-08-22T13:28:20+08:00",
-          "tree_id": "14e0273567151db7619a40e7afca39e2c5885ae1",
-          "url": "https://github.com/f1shl3gs/vertex/commit/921dcde50b1e17cde0db02cdf8d285cc83bc873a"
-        },
-        "date": 1787377173321,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 586,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42047.4,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "417339aa2fd4d32db07f88223b22fd3e6fec5d45",
           "message": "Merge pull request #3021 from f1shl3gs/dependabot/cargo/crc32fast-1.5.1\n\nchore(deps): bump crc32fast from 1.5.0 to 1.5.1",
           "timestamp": "2026-08-30T21:14:14+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41961.8,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d4bc143276fe52a8161161d904366ad80dc26a23",
+          "message": "Merge pull request #3127 from f1shl3gs/dependabot/cargo/inventory-0.3.27\n\nchore(deps): bump inventory from 0.3.25 to 0.3.27",
+          "timestamp": "2026-12-22T12:27:00+08:00",
+          "tree_id": "cc9aff44be7b778a44fa811c970e82adf8448b54",
+          "url": "https://github.com/f1shl3gs/vertex/commit/d4bc143276fe52a8161161d904366ad80dc26a23"
+        },
+        "date": 1797914246780,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 541,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41961.5,
             "unit": "KiB"
           }
         ]
