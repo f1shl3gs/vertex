@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797913760559,
+  "lastUpdate": 1797913799785,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "1de00fdf5b7a83cc7902f8b00ee21ab309550366",
-          "message": "Merge pull request #3010 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade",
-          "timestamp": "2026-07-30T15:16:58+08:00",
-          "tree_id": "20097050694072d4c8df8da612f6010df62f1b91",
-          "url": "https://github.com/f1shl3gs/vertex/commit/1de00fdf5b7a83cc7902f8b00ee21ab309550366"
-        },
-        "date": 1785395941804,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 530250,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 383620,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5833ca910b7fd90e40debc3430e123613cca3eea",
+          "message": "Merge pull request #3126 from f1shl3gs/dependabot/cargo/tonic-50b137a3d6\n\nchore(deps): bump the tonic group with 4 updates",
+          "timestamp": "2026-12-22T12:27:58+08:00",
+          "tree_id": "d72c1746d8eda468a716624bcaff348122da3c0c",
+          "url": "https://github.com/f1shl3gs/vertex/commit/5833ca910b7fd90e40debc3430e123613cca3eea"
+        },
+        "date": 1797913784026,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 263800,
             "unit": "ns/op"
           }
         ]
