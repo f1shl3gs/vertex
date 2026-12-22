@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797913758773,
+  "lastUpdate": 1797913760559,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -2905,45 +2905,6 @@ window.BENCHMARK_DATA = {
       }
     ],
     "metrics": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "577cdc4bef92ee6231723948628ea9c494ff8f75",
-          "message": "Merge pull request #3009 from f1shl3gs/cargo/update\n\nmisc: cargo update",
-          "timestamp": "2026-07-30T13:59:38+08:00",
-          "tree_id": "d7efcddcd3ab50511c29f2ee6ae384b6d0595004",
-          "url": "https://github.com/f1shl3gs/vertex/commit/577cdc4bef92ee6231723948628ea9c494ff8f75"
-        },
-        "date": 1785391321104,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "metrics/without_labels",
-            "value": 16.978,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_2_labels",
-            "value": 88.733,
-            "unit": "ns/op"
-          },
-          {
-            "name": "metrics/with_4_labels",
-            "value": 169.63,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -6801,6 +6762,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "metrics/with_4_labels",
             "value": 100.2,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d4bc143276fe52a8161161d904366ad80dc26a23",
+          "message": "Merge pull request #3127 from f1shl3gs/dependabot/cargo/inventory-0.3.27\n\nchore(deps): bump inventory from 0.3.25 to 0.3.27",
+          "timestamp": "2026-12-22T12:27:00+08:00",
+          "tree_id": "cc9aff44be7b778a44fa811c970e82adf8448b54",
+          "url": "https://github.com/f1shl3gs/vertex/commit/d4bc143276fe52a8161161d904366ad80dc26a23"
+        },
+        "date": 1797913744296,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "metrics/without_labels",
+            "value": 29.869,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_2_labels",
+            "value": 64.678,
+            "unit": "ns/op"
+          },
+          {
+            "name": "metrics/with_4_labels",
+            "value": 109.11,
             "unit": "ns/op"
           }
         ]
