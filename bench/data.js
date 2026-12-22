@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797914183720,
+  "lastUpdate": 1797914212788,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc",
-          "message": "Merge pull request #3018 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade incompatible",
-          "timestamp": "2026-08-14T12:37:57+08:00",
-          "tree_id": "6328d1203db8dc4ee98e57fcc499063e342e8698",
-          "url": "https://github.com/f1shl3gs/vertex/commit/89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc"
-        },
-        "date": 1786682943883,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 592,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 41998.4,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "921dcde50b1e17cde0db02cdf8d285cc83bc873a",
           "message": "Merge pull request #3019 from f1shl3gs/extensions/heartbeat\n\nextensions: add a simple heartbeat extension",
           "timestamp": "2026-08-22T13:28:20+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41956.7,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5833ca910b7fd90e40debc3430e123613cca3eea",
+          "message": "Merge pull request #3126 from f1shl3gs/dependabot/cargo/tonic-50b137a3d6\n\nchore(deps): bump the tonic group with 4 updates",
+          "timestamp": "2026-12-22T12:27:58+08:00",
+          "tree_id": "d72c1746d8eda468a716624bcaff348122da3c0c",
+          "url": "https://github.com/f1shl3gs/vertex/commit/5833ca910b7fd90e40debc3430e123613cca3eea"
+        },
+        "date": 1797914195506,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 435,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41961.8,
             "unit": "KiB"
           }
         ]
