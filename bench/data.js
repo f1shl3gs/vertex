@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798187424260,
+  "lastUpdate": 1798220310449,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "9067dda74e7de50409c8224fb49133ba020842de",
-          "message": "Merge pull request #3016 from f1shl3gs/deps/async-trait_0.1.92\n\ndeps: bump async-trait to 0.1.92",
-          "timestamp": "2026-08-10T20:25:47+08:00",
-          "tree_id": "870afc8675783397556af22c4cfa2aef4afd18a7",
-          "url": "https://github.com/f1shl3gs/vertex/commit/9067dda74e7de50409c8224fb49133ba020842de"
-        },
-        "date": 1786364867228,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 502230,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 530510,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d312ea2e1e37808e4a465224f10394a493ffbf53",
+          "message": "Merge pull request #3131 from f1shl3gs/toolchain/1.101.0\n\ntoolchain: 1.101.0",
+          "timestamp": "2026-12-26T01:35:56+08:00",
+          "tree_id": "5418f14c6a0bc22391d2d19991cc846b74991c37",
+          "url": "https://github.com/f1shl3gs/vertex/commit/d312ea2e1e37808e4a465224f10394a493ffbf53"
+        },
+        "date": 1798220286597,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 517990,
             "unit": "ns/op"
           }
         ]
