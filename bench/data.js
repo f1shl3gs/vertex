@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798176205284,
+  "lastUpdate": 1798176469372,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "c964c23a7dcb349bd432d9f2e54efe0cc2dc917c",
-          "message": "Merge pull request #3013 from f1shl3gs/misc/remove_unused_deps\n\nmisc: remove unused deps",
-          "timestamp": "2026-08-04T20:11:08+08:00",
-          "tree_id": "495d13ba4dc3042298dd1e4494b9a657cbf2a8c5",
-          "url": "https://github.com/f1shl3gs/vertex/commit/c964c23a7dcb349bd432d9f2e54efe0cc2dc917c"
-        },
-        "date": 1785846089611,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7904300,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 836180,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 52.578,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "f204d1a872044617de8e7943eaca4ff4c9ace1bf",
           "message": "Merge pull request #3014 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade",
           "timestamp": "2026-08-04T21:24:26+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 30.349,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "87ff32f92e3978b5fb22f940a8b98118414b2c96",
+          "message": "Merge pull request #3128 from f1shl3gs/dependabot/cargo/tokio-1.55.0\n\nchore(deps): bump tokio from 1.54.2 to 1.55.0",
+          "timestamp": "2026-12-25T13:18:34+08:00",
+          "tree_id": "552b9562921c7ec817c61dd4f673628902a3ba84",
+          "url": "https://github.com/f1shl3gs/vertex/commit/87ff32f92e3978b5fb22f940a8b98118414b2c96"
+        },
+        "date": 1798176449830,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5185700,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 344960,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 38.955,
             "unit": "ns/op"
           }
         ]
