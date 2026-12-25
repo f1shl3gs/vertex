@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798187421060,
+  "lastUpdate": 1798187424260,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "73205bd60fc40a2fe6356775f6c7deb8166f0d9b",
-          "message": "Merge pull request #3020 from f1shl3gs/dependabot/cargo/quick-xml-0.42.0\n\nchore(deps): bump quick-xml from 0.41.0 to 0.42.0",
-          "timestamp": "2026-08-30T21:14:40+08:00",
-          "tree_id": "aad171b45deabdaf7ce91a804df247b40b03d841",
-          "url": "https://github.com/f1shl3gs/vertex/commit/73205bd60fc40a2fe6356775f6c7deb8166f0d9b"
-        },
-        "date": 1788096351640,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 595,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42053.8,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "df8f567317c1aa5ee2f8dd324a72468be5f9dc58",
           "message": "Merge pull request #3024 from f1shl3gs/dependabot/cargo/hyper-1.11.1\n\nchore(deps): bump hyper from 1.11.0 to 1.11.1",
           "timestamp": "2026-09-01T18:50:36+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41945.8,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "680224028c95b5a7465eba8c4a22ec24bc1577d3",
+          "message": "Merge pull request #3130 from f1shl3gs/dependabot/cargo/quick-xml-0.43.0\n\nchore(deps): bump quick-xml from 0.42.0 to 0.43.0",
+          "timestamp": "2026-12-25T16:20:44+08:00",
+          "tree_id": "2d80837040fc36705c35d5975f26c96d73d03e3f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/680224028c95b5a7465eba8c4a22ec24bc1577d3"
+        },
+        "date": 1798187405883,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 454,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41942,
             "unit": "KiB"
           }
         ]
