@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798176469372,
+  "lastUpdate": 1798176497647,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "f204d1a872044617de8e7943eaca4ff4c9ace1bf",
-          "message": "Merge pull request #3014 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade",
-          "timestamp": "2026-08-04T21:24:26+08:00",
-          "tree_id": "44a7ce21d6bcd44a92828c1e7cc9fc6db36b3125",
-          "url": "https://github.com/f1shl3gs/vertex/commit/f204d1a872044617de8e7943eaca4ff4c9ace1bf"
-        },
-        "date": 1785850469334,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7746800,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 788160,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 52.998,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "b83dd8b533e92ce8d13b6c51ac23906896000eb5",
           "message": "Merge pull request #3017 from f1shl3gs/deps/thiserror_2.0.20\n\ndeps: bump thiserror to 2.0.20",
           "timestamp": "2026-08-10T20:23:50+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 38.955,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "91d3746fa0717bee0e733910841ff42392ba5670",
+          "message": "Merge pull request #3129 from f1shl3gs/dependabot/cargo/libc-0.2.192\n\nchore(deps): bump libc from 0.2.191 to 0.2.192",
+          "timestamp": "2026-12-25T13:19:36+08:00",
+          "tree_id": "a0a951802b8a7c67c2853743d5d2c0aac8a9fb97",
+          "url": "https://github.com/f1shl3gs/vertex/commit/91d3746fa0717bee0e733910841ff42392ba5670"
+        },
+        "date": 1798176482061,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 3956200,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 582360,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 30.335,
             "unit": "ns/op"
           }
         ]
