@@ -17,6 +17,7 @@ debug = false
 strip = true
 lto = "fat"
 codegen-units = 1
+trim-paths = "object"
 # This option will increase a lot CPU
 # opt-level = "z"
 
@@ -25,6 +26,7 @@ codegen-units = 1
 [profile.release]
 debug = false
 lto = "thin"
+trim-paths = "object"
 
 # This profile optimizes for short build times at the expense of larger binary size and slower
 # runtime performance.
