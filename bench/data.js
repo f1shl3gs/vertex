@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798187023237,
+  "lastUpdate": 1798187046803,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b83dd8b533e92ce8d13b6c51ac23906896000eb5",
-          "message": "Merge pull request #3017 from f1shl3gs/deps/thiserror_2.0.20\n\ndeps: bump thiserror to 2.0.20",
-          "timestamp": "2026-08-10T20:23:50+08:00",
-          "tree_id": "2f9e8713ea35737e443d514f58ab564be858ea1e",
-          "url": "https://github.com/f1shl3gs/vertex/commit/b83dd8b533e92ce8d13b6c51ac23906896000eb5"
-        },
-        "date": 1786364775601,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 22.361,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 179.33,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 334.28,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 704.72,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "9067dda74e7de50409c8224fb49133ba020842de",
           "message": "Merge pull request #3016 from f1shl3gs/deps/async-trait_0.1.92\n\ndeps: bump async-trait to 0.1.92",
           "timestamp": "2026-08-10T20:25:47+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 456.83,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "680224028c95b5a7465eba8c4a22ec24bc1577d3",
+          "message": "Merge pull request #3130 from f1shl3gs/dependabot/cargo/quick-xml-0.43.0\n\nchore(deps): bump quick-xml from 0.42.0 to 0.43.0",
+          "timestamp": "2026-12-25T16:20:44+08:00",
+          "tree_id": "2d80837040fc36705c35d5975f26c96d73d03e3f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/680224028c95b5a7465eba8c4a22ec24bc1577d3"
+        },
+        "date": 1798187020497,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 20.359,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 161.13,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 321.99,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 632.71,
             "unit": "ns/op"
           }
         ]
