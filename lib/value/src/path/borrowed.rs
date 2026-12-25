@@ -60,7 +60,7 @@ impl<'a, 'b> ValuePath<'a> for &'b Vec<BorrowedSegment<'a>> {
     type Iter = Cloned<Iter<'b, BorrowedSegment<'a>>>;
 
     fn segment_iter(&self) -> Self::Iter {
-        self.as_slice().iter().cloned()
+        self.iter().cloned()
     }
 }
 

@@ -258,10 +258,10 @@ impl TryFrom<String> for Template {
     }
 }
 
-impl TryFrom<&str> for Template {
-    type Error = TemplateParseError;
+impl core::str::FromStr for Template {
+    type Err = TemplateParseError;
 
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
+    fn from_str(value: &str) -> Result<Self, Self::Err> {
         Template::parse(value)
     }
 }
@@ -395,6 +395,8 @@ impl Template {
 
 #[cfg(test)]
 mod tests {
+    use std::str::FromStr;
+
     use chrono::TimeZone;
     use event::log::metadata_path;
     use event::{Event, LogRecord, tags};
@@ -403,16 +405,16 @@ mod tests {
 
     #[test]
     fn get_fields() {
-        let f1 = Template::try_from("{{ foo }}")
+        let f1 = Template::from_str("{{ foo }}")
             .unwrap()
             .get_fields()
             .unwrap();
-        let f2 = Template::try_from("{{ foo }}-{{ bar }}")
+        let f2 = Template::from_str("{{ foo }}-{{ bar }}")
             .unwrap()
             .get_fields()
             .unwrap();
-        let f3 = Template::try_from("nofield").unwrap().get_fields();
-        let f4 = Template::try_from("%F").unwrap().get_fields();
+        let f3 = Template::from_str("nofield").unwrap().get_fields();
+        let f4 = Template::from_str("%F").unwrap().get_fields();
 
         assert_eq!(f1, vec!["foo"]);
         assert_eq!(f2, vec!["foo", "bar"]);
@@ -422,15 +424,15 @@ mod tests {
 
     #[test]
     fn is_dynamic() {
-        assert!(Template::try_from("/kube-demo/%F").unwrap().is_dynamic());
-        assert!(!Template::try_from("/kube-demo/echo").unwrap().is_dynamic());
+        assert!(Template::from_str("/kube-demo/%F").unwrap().is_dynamic());
+        assert!(!Template::from_str("/kube-demo/echo").unwrap().is_dynamic());
         assert!(
-            Template::try_from("/kube-demo/{{ foo }}")
+            Template::from_str("/kube-demo/{{ foo }}")
                 .unwrap()
                 .is_dynamic()
         );
         assert!(
-            Template::try_from("/kube-demo/{{ foo }}/%F")
+            Template::from_str("/kube-demo/{{ foo }}/%F")
                 .unwrap()
                 .is_dynamic()
         );
@@ -439,7 +441,7 @@ mod tests {
     #[test]
     fn render_log_static() {
         let event = Event::Log(LogRecord::from("hello world"));
-        let template = Template::try_from("foo").unwrap();
+        let template = Template::from_str("foo").unwrap();
 
         assert_eq!(Ok(Bytes::from("foo")), template.render(&event))
     }
@@ -448,7 +450,7 @@ mod tests {
     fn render_log_dynamic() {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert("log_stream", "stream");
-        let template = Template::try_from("{{log_stream}}").unwrap();
+        let template = Template::from_str("{{log_stream}}").unwrap();
 
         assert_eq!(Ok(Bytes::from("stream")), template.render(&event))
     }
@@ -459,7 +461,7 @@ mod tests {
         event
             .as_mut_log()
             .insert(metadata_path!("metadata_key"), "metadata_value");
-        let template = Template::try_from("{{%metadata_key}}").unwrap();
+        let template = Template::from_str("{{%metadata_key}}").unwrap();
 
         assert_eq!(Ok(Bytes::from("metadata_value")), template.render(&event))
     }
@@ -468,7 +470,7 @@ mod tests {
     fn render_log_dynamic_with_prefix() {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert("log_stream", "stream");
-        let template = Template::try_from("abcd-{{log_stream}}").unwrap();
+        let template = Template::from_str("abcd-{{log_stream}}").unwrap();
 
         assert_eq!(Ok(Bytes::from("abcd-stream")), template.render(&event))
     }
@@ -477,7 +479,7 @@ mod tests {
     fn render_log_dynamic_with_postfix() {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert("log_stream", "stream");
-        let template = Template::try_from("{{log_stream}}-abcd").unwrap();
+        let template = Template::from_str("{{log_stream}}-abcd").unwrap();
 
         assert_eq!(Ok(Bytes::from("stream-abcd")), template.render(&event))
     }
@@ -485,7 +487,7 @@ mod tests {
     #[test]
     fn render_log_dynamic_missing_key() {
         let event = Event::Log(LogRecord::from("hello world"));
-        let template = Template::try_from("{{log_stream}}-{{foo}}").unwrap();
+        let template = Template::from_str("{{log_stream}}-{{foo}}").unwrap();
 
         assert_eq!(
             Err(TemplateRenderingError::MissingKeys(vec![
@@ -501,7 +503,7 @@ mod tests {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert("foo", "bar");
         event.as_mut_log().insert("baz", "quux");
-        let template = Template::try_from("stream-{{foo}}-{{baz}}.log").unwrap();
+        let template = Template::from_str("stream-{{foo}}-{{baz}}.log").unwrap();
 
         assert_eq!(
             Ok(Bytes::from("stream-bar-quux.log")),
@@ -514,7 +516,7 @@ mod tests {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert("foo", "bar");
         event.as_mut_log().insert("baz", "quux");
-        let template = Template::try_from(r"{stream}{\{{}}}-{{foo}}-{{baz}}.log").unwrap();
+        let template = Template::from_str(r"{stream}{\{{}}}-{{foo}}-{{baz}}.log").unwrap();
 
         assert_eq!(
             Ok(Bytes::from(r"{stream}{\{{}}}-bar-quux.log")),
@@ -532,7 +534,7 @@ mod tests {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert(log_schema().timestamp_key(), ts);
 
-        let template = Template::try_from("abcd-%F").unwrap();
+        let template = Template::from_str("abcd-%F").unwrap();
 
         assert_eq!(Ok(Bytes::from("abcd-2001-02-03")), template.render(&event))
     }
@@ -547,7 +549,7 @@ mod tests {
         let mut event = Event::Log(LogRecord::from("hello world"));
         event.as_mut_log().insert(log_schema().timestamp_key(), ts);
 
-        let template = Template::try_from("abcd-%F_%T").unwrap();
+        let template = Template::from_str("abcd-%F_%T").unwrap();
 
         assert_eq!(
             Ok(Bytes::from("abcd-2001-02-03_04:05:06")),
@@ -566,7 +568,7 @@ mod tests {
         event.as_mut_log().insert("foo", "butts");
         event.as_mut_log().insert(log_schema().timestamp_key(), ts);
 
-        let template = Template::try_from("{{ foo }}-%F_%T").unwrap();
+        let template = Template::from_str("{{ foo }}-%F_%T").unwrap();
 
         assert_eq!(
             Ok(Bytes::from("butts-2001-02-03_04:05:06")),
@@ -585,7 +587,7 @@ mod tests {
         event.as_mut_log().insert("format", "%F");
         event.as_mut_log().insert(log_schema().timestamp_key(), ts);
 
-        let template = Template::try_from("nested {{ format }} %T").unwrap();
+        let template = Template::from_str("nested {{ format }} %T").unwrap();
 
         assert_eq!(
             Ok(Bytes::from("nested %F 04:05:06")),
@@ -604,7 +606,7 @@ mod tests {
         event.as_mut_log().insert("\"%F\"", "foo");
         event.as_mut_log().insert(log_schema().timestamp_key(), ts);
 
-        let template = Template::try_from("nested {{ \"%F\" }} %T").unwrap();
+        let template = Template::from_str("nested {{ \"%F\" }} %T").unwrap();
 
         assert_eq!(
             Ok(Bytes::from("nested foo 04:05:06")),
@@ -614,7 +616,7 @@ mod tests {
 
     #[test]
     fn render_metric_timestamp() {
-        let template = Template::try_from("timestamp %F %T").unwrap();
+        let template = Template::from_str("timestamp %F %T").unwrap();
 
         assert_eq!(
             Ok(Bytes::from("timestamp 2002-03-04 05:06:07")),
@@ -624,7 +626,7 @@ mod tests {
 
     #[test]
     fn render_metric_with_tags() {
-        let template = Template::try_from("name={{name}} component={{tags.component}}").unwrap();
+        let template = Template::from_str("name={{name}} component={{tags.component}}").unwrap();
         let metric = sample_metric().with_tags(tags!(
             "test" => "true",
             "component" => "template",
@@ -637,7 +639,7 @@ mod tests {
 
     #[test]
     fn render_metric_without_tags() {
-        let template = Template::try_from("name={{name}} component={{tags.component}}").unwrap();
+        let template = Template::from_str("name={{name}} component={{tags.component}}").unwrap();
         assert_eq!(
             Err(TemplateRenderingError::MissingKeys(vec![
                 "tags.component".into()
@@ -648,7 +650,7 @@ mod tests {
 
     // #[test]
     // fn render_metric_with_namespace() {
-    //     let template = Template::try_from("namespace={{namespace}} name={{name}}").unwrap();
+    //     let template = Template::from_str("namespace={{namespace}} name={{name}}").unwrap();
     //     let metric = sample_metric();
     //     assert_eq!(
     //         Ok(Bytes::from("namespace=vertex-test name=a-counter")),
@@ -658,7 +660,7 @@ mod tests {
 
     #[test]
     fn render_metric_without_namespace() {
-        let template = Template::try_from("namespace={{namespace}} name={{name}}").unwrap();
+        let template = Template::from_str("namespace={{namespace}} name={{name}}").unwrap();
         let metric = sample_metric();
         assert_eq!(
             Err(TemplateRenderingError::MissingKeys(vec![

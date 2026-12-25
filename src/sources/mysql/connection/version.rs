@@ -78,10 +78,10 @@ impl PartialOrd<(u8, u8, u8)> for Version {
     }
 }
 
-impl TryFrom<&str> for Version {
-    type Error = Error;
+impl core::str::FromStr for Version {
+    type Err = Error;
 
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
+    fn from_str(value: &str) -> Result<Self, Self::Err> {
         let mut fields = value.split(|c: char| !c.is_ascii_digit());
 
         let field = fields

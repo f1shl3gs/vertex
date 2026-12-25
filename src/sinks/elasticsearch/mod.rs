@@ -19,6 +19,7 @@ use event::{EventRef, LogRecord};
 use framework::template::{Template, TemplateParseError};
 use http::uri::InvalidUri;
 use serde::{Deserialize, Serialize};
+use std::str::FromStr;
 use thiserror::Error;
 
 #[derive(Clone, Copy, Debug, Deserialize, Serialize, PartialEq, Eq, Hash)]
@@ -38,10 +39,10 @@ impl BulkAction {
     }
 }
 
-impl TryFrom<&str> for BulkAction {
-    type Error = String;
+impl FromStr for BulkAction {
+    type Err = String;
 
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
+    fn from_str(value: &str) -> Result<Self, Self::Err> {
         match value {
             "index" => Ok(BulkAction::Index),
             "create" => Ok(BulkAction::Create),
@@ -90,7 +91,7 @@ impl ElasticsearchCommonMode {
                         );
                     })
                     .ok()
-                    .and_then(|value| BulkAction::try_from(value.as_str()).ok()),
+                    .and_then(|value| BulkAction::from_str(value.as_str()).ok()),
                 None => Some(BulkAction::Index),
             },
             ElasticsearchCommonMode::DataStream(_) => Some(BulkAction::Create),
