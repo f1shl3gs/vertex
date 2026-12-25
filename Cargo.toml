@@ -17,7 +17,6 @@ debug = false
 strip = true
 lto = "fat"
 codegen-units = 1
-trim-paths = "object"
 # This option will increase a lot CPU
 # opt-level = "z"
 
