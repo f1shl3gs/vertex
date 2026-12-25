@@ -192,6 +192,7 @@ pub fn valid_label_name(label: &Template) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::str::FromStr;
 
     #[test]
     fn generate_config() {
@@ -213,7 +214,7 @@ mod tests {
         ];
 
         for (input, want) in inputs {
-            let tmpl = input.try_into().unwrap();
+            let tmpl = Template::from_str(input).unwrap();
             assert_eq!(valid_label_name(&tmpl), want, "input: {input}");
         }
     }

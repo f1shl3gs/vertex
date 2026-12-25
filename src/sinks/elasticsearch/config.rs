@@ -1,4 +1,5 @@
 use std::collections::{BTreeMap, HashMap};
+use std::str::FromStr;
 
 use codecs::encoding::Transformer;
 use configurable::{Configurable, configurable_component};
@@ -99,15 +100,15 @@ impl Default for DataStreamConfig {
 
 impl DataStreamConfig {
     fn default_type() -> Template {
-        Template::try_from("logs").expect("couldn't build default type template")
+        Template::from_str("logs").expect("couldn't build default type template")
     }
 
     fn default_dataset() -> Template {
-        Template::try_from("generic").expect("couldn't build default dataset")
+        Template::from_str("generic").expect("couldn't build default dataset")
     }
 
     fn default_namespace() -> Template {
-        Template::try_from("default").expect("couldn't build default namespace template")
+        Template::from_str("default").expect("couldn't build default namespace template")
     }
 
     const fn default_auto_routing() -> bool {
@@ -302,7 +303,7 @@ impl Config {
             .and_then(|c| c.index.as_deref())
             .map(String::from)
             .unwrap_or_else(BulkConfig::default_index);
-        Ok(Template::try_from(index.as_str()).map_err(ParseError::IndexTemplate)?)
+        Ok(Template::from_str(index.as_str()).map_err(ParseError::IndexTemplate)?)
     }
 
     pub fn bulk_action(&self) -> crate::Result<Option<Template>> {
@@ -310,7 +311,7 @@ impl Config {
             .bulk
             .as_ref()
             .and_then(|c| c.action.as_deref())
-            .map(|value| Template::try_from(value).map_err(ParseError::BatchActionTemplate))
+            .map(|value| Template::from_str(value).map_err(ParseError::BatchActionTemplate))
             .transpose()?)
     }
 

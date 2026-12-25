@@ -1,5 +1,6 @@
 use criterion::{BatchSize, Criterion, Throughput, criterion_group, criterion_main};
 use framework::template::Template;
+use std::str::FromStr;
 use vertex::sinks::loki::valid_label_name;
 
 const VALID: [&str; 4] = ["name", " name ", "bee_bop", "a09b"];
@@ -12,7 +13,7 @@ fn bench_valid_label_name(c: &mut Criterion) {
     group.bench_function("valid_label_name", |b| {
         for tmpl in VALID {
             b.iter_batched(
-                || Template::try_from(tmpl).unwrap(),
+                || Template::from_str(tmpl).unwrap(),
                 |label| valid_label_name(&label),
                 BatchSize::SmallInput,
             );
@@ -20,7 +21,7 @@ fn bench_valid_label_name(c: &mut Criterion) {
 
         for tmpl in INVALID {
             b.iter_batched(
-                || Template::try_from(tmpl).unwrap(),
+                || Template::from_str(tmpl).unwrap(),
                 |label| valid_label_name(&label),
                 BatchSize::SmallInput,
             );

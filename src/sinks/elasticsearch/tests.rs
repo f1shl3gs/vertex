@@ -1,4 +1,5 @@
 use std::assert_matches;
+use std::str::FromStr;
 
 use chrono::{TimeZone, Utc};
 use codecs::encoding::Transformer;
@@ -104,7 +105,7 @@ async fn encode_datastream_mode_no_routing() {
         mode: ElasticsearchMode::DataStream,
         data_stream: Some(DataStreamConfig {
             auto_routing: false,
-            namespace: Template::try_from("something").unwrap(),
+            namespace: Template::from_str("something").unwrap(),
             ..Default::default()
         }),
         ..Default::default()
@@ -184,7 +185,7 @@ async fn encode_datastream_mode_no_sync() {
         endpoint: "https://example.com".into(),
         mode: ElasticsearchMode::DataStream,
         data_stream: Some(DataStreamConfig {
-            namespace: Template::try_from("something").unwrap(),
+            namespace: Template::from_str("something").unwrap(),
             sync_fields: false,
             ..Default::default()
         }),

@@ -414,6 +414,7 @@ mod tests {
     use super::*;
 
     use std::pin::pin;
+    use std::str::FromStr;
 
     use chrono::TimeDelta;
     use codecs::encoding::JsonSerializer;
@@ -451,13 +452,13 @@ mod tests {
     fn encoder_with_labels() {
         let mut labels = HashMap::default();
         labels.insert(
-            Template::try_from("k1").unwrap(),
-            Template::try_from("v1").unwrap(),
+            Template::from_str("k1").unwrap(),
+            Template::from_str("v1").unwrap(),
         );
 
         labels.insert(
-            Template::try_from("{{ name }}").unwrap(),
-            Template::try_from("{{ value }}").unwrap(),
+            Template::from_str("{{ name }}").unwrap(),
+            Template::from_str("{{ value }}").unwrap(),
         );
 
         let mut encoder = EventEncoder {
@@ -510,12 +511,12 @@ mod tests {
     fn encoder_no_record_labels() {
         let mut labels = HashMap::default();
         labels.insert(
-            Template::try_from("k1").unwrap(),
-            Template::try_from("v1").unwrap(),
+            Template::from_str("k1").unwrap(),
+            Template::from_str("v1").unwrap(),
         );
         labels.insert(
-            Template::try_from("{{ name }}").unwrap(),
-            Template::try_from("{{ value }}").unwrap(),
+            Template::from_str("{{ name }}").unwrap(),
+            Template::from_str("{{ value }}").unwrap(),
         );
 
         let mut encoder = EventEncoder {

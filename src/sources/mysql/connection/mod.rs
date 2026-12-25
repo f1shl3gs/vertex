@@ -8,10 +8,10 @@ mod version;
 #[cfg(test)]
 mod mock;
 
+use bytes::{BufMut, BytesMut};
 use std::net::SocketAddr;
 use std::num::{ParseFloatError, ParseIntError};
-
-use bytes::{BufMut, BytesMut};
+use std::str::FromStr;
 use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use tokio::net::TcpStream;
 
@@ -190,7 +190,7 @@ impl Connection {
 
         let packet = conn.recv_packet().await?;
         let handshake = Handshake::deserialize(packet)?;
-        let version = Version::try_from(handshake.server_version)?;
+        let version = Version::from_str(handshake.server_version)?;
 
         debug!(
             message = "receiving handshake request",
