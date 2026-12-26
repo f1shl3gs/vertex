@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798270542598,
+  "lastUpdate": 1798270563875,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc",
-          "message": "Merge pull request #3018 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade incompatible",
-          "timestamp": "2026-08-14T12:37:57+08:00",
-          "tree_id": "6328d1203db8dc4ee98e57fcc499063e342e8698",
-          "url": "https://github.com/f1shl3gs/vertex/commit/89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc"
-        },
-        "date": 1786682465201,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 51.403,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 193.57,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 328.13,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 690.84,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "921dcde50b1e17cde0db02cdf8d285cc83bc873a",
           "message": "Merge pull request #3019 from f1shl3gs/extensions/heartbeat\n\nextensions: add a simple heartbeat extension",
           "timestamp": "2026-08-22T13:28:20+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 578.73,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b076a4df59291f6fe73cbecec2fd56322be47553",
+          "message": "Merge pull request #3134 from f1shl3gs/dependabot/cargo/thiserror-2.0.23\n\nchore(deps): bump thiserror from 2.0.21 to 2.0.23",
+          "timestamp": "2026-12-26T15:32:57+08:00",
+          "tree_id": "cf86ca2cc87dd8c4b55a1b19d36c883645e17b71",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b076a4df59291f6fe73cbecec2fd56322be47553"
+        },
+        "date": 1798270537289,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 20.301,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 150.04,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 277.57,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 582.77,
             "unit": "ns/op"
           }
         ]
