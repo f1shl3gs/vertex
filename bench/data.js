@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798270986864,
+  "lastUpdate": 1798270990438,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc",
-          "message": "Merge pull request #3018 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade incompatible",
-          "timestamp": "2026-08-14T12:37:57+08:00",
-          "tree_id": "6328d1203db8dc4ee98e57fcc499063e342e8698",
-          "url": "https://github.com/f1shl3gs/vertex/commit/89fc6d5d514743c997e1fe2bebb2c5306c4e9ffc"
-        },
-        "date": 1786682866320,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7443100,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 681110,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 52.509,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "921dcde50b1e17cde0db02cdf8d285cc83bc873a",
           "message": "Merge pull request #3019 from f1shl3gs/extensions/heartbeat\n\nextensions: add a simple heartbeat extension",
           "timestamp": "2026-08-22T13:28:20+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 38.594,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f0499ab49a07f5339abc0174ad7336f8f36a9df4",
+          "message": "Merge pull request #3132 from f1shl3gs/dependabot/cargo/zstd-0.14.6\n\nchore(deps): bump zstd from 0.14.5 to 0.14.6",
+          "timestamp": "2026-12-26T15:34:21+08:00",
+          "tree_id": "2120fe681afa428a99e189a55c263da3630d282f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/f0499ab49a07f5339abc0174ad7336f8f36a9df4"
+        },
+        "date": 1798270970084,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 5215900,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 661660,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 41.345,
             "unit": "ns/op"
           }
         ]
