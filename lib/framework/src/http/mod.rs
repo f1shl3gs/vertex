@@ -22,6 +22,7 @@ use hyper_util::rt::TokioExecutor;
 use metrics::{Attributes, exponential_buckets};
 use proxy::ProxyConnector;
 use rustls::ClientConfig;
+use rustls::crypto::CryptoProvider;
 use thiserror::Error;
 use tracing::Instrument;
 use tracing_internal::SpanExt;
@@ -113,10 +114,17 @@ where
 
         let config = match tls_config {
             Some(config) => config.client_config()?,
-            None => ClientConfig::builder()
-                .with_native_roots()
-                .map_err(TlsError::NativeCerts)?
-                .with_no_client_auth(),
+            None => {
+                let provider = CryptoProvider::get_default()
+                    .expect("default CryptoProvider not defined")
+                    .clone();
+                ClientConfig::builder_with_provider(provider)
+                    .with_safe_default_protocol_versions()
+                    .unwrap()
+                    .with_native_roots()
+                    .map_err(TlsError::NativeCerts)?
+                    .with_no_client_auth()
+            }
         };
 
         let https = hyper_rustls::HttpsConnector::from((http, config));

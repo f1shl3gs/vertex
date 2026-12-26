@@ -2,6 +2,7 @@ use std::path::{Path, PathBuf};
 use std::sync::Arc;
 
 use rustls::client::danger::{HandshakeSignatureValid, ServerCertVerified, ServerCertVerifier};
+use rustls::crypto::CryptoProvider;
 use rustls::pki_types::{CertificateDer, ServerName, UnixTime};
 use rustls::{ClientConfig, DigitallySignedStruct, RootCertStore, SignatureScheme};
 use rustls_native_certs::CertificateResult;
@@ -277,8 +278,13 @@ pub fn from_config(path: impl AsRef<Path>) -> Result<Config, Error> {
         root_store
     };
 
+    let provider = CryptoProvider::get_default()
+        .expect("default CryptoProvider not defined")
+        .clone();
     let (chain, pkey) = client_auth(&identity_pem)?;
-    let mut tls = ClientConfig::builder()
+    let mut tls = ClientConfig::builder_with_provider(provider)
+        .with_safe_default_protocol_versions()
+        .unwrap()
         .with_root_certificates(root_store)
         .with_client_auth_cert(chain, pkey)
         .map_err(Error::InvalidPrivateKey)?;

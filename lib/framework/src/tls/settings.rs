@@ -5,6 +5,7 @@ use std::{fs, io};
 use configurable::Configurable;
 use rustls::client::WebPkiServerVerifier;
 use rustls::client::danger::{HandshakeSignatureValid, ServerCertVerified};
+use rustls::crypto::CryptoProvider;
 use rustls::pki_types::{CertificateDer, PrivateKeyDer, ServerName, UnixTime};
 use rustls::server::WebPkiClientVerifier;
 use rustls::{CertificateError, ClientConfig, DigitallySignedStruct, Error, SignatureScheme};
@@ -117,7 +118,13 @@ impl TlsConfig {
         }
 
         let root_store = Arc::new(root_store);
-        let builder = ClientConfig::builder().with_root_certificates(Arc::clone(&root_store));
+        let provider = CryptoProvider::get_default()
+            .expect("default CryptoProvider not defined")
+            .clone();
+        let builder = ClientConfig::builder_with_provider(provider)
+            .with_safe_default_protocol_versions()
+            .unwrap()
+            .with_root_certificates(Arc::clone(&root_store));
         let mut config = match (&self.cert, &self.key) {
             (Some(cert_file), Some(key_file)) => {
                 let certs = load_certs(cert_file)?;
@@ -132,10 +139,13 @@ impl TlsConfig {
             (None, None) => builder.with_no_client_auth(),
         };
 
+        let provider = CryptoProvider::get_default()
+            .expect("default CryptoProvider not defined")
+            .clone();
         config
             .dangerous()
             .set_certificate_verifier(Arc::new(ServerCertVerifier {
-                inner: WebPkiServerVerifier::builder(root_store)
+                inner: WebPkiServerVerifier::builder_with_provider(root_store, provider)
                     .build()
                     .map_err(TlsError::VerifierBuild)?,
                 verify_certificate: self.verify_certificate,
@@ -146,6 +156,9 @@ impl TlsConfig {
     }
 
     pub fn server_config(&self) -> Result<ServerConfig, TlsError> {
+        let provider = CryptoProvider::get_default()
+            .expect("default CryptoProvider not defined")
+            .clone();
         let builder = if let Some(ca_file) = &self.ca {
             let certs = load_certs(ca_file)?;
             let mut store = RootCertStore::empty();
@@ -153,12 +166,19 @@ impl TlsConfig {
                 store.add(cert).map_err(TlsError::AddCertToStore)?;
             }
 
-            let client_auth = WebPkiClientVerifier::builder(Arc::new(store))
-                .build()
-                .map_err(TlsError::VerifierBuild)?;
-            ServerConfig::builder().with_client_cert_verifier(client_auth)
+            let client_auth =
+                WebPkiClientVerifier::builder_with_provider(Arc::new(store), provider.clone())
+                    .build()
+                    .map_err(TlsError::VerifierBuild)?;
+            ServerConfig::builder_with_provider(provider)
+                .with_safe_default_protocol_versions()
+                .unwrap()
+                .with_client_cert_verifier(client_auth)
         } else {
-            ServerConfig::builder().with_no_client_auth()
+            ServerConfig::builder_with_provider(provider)
+                .with_safe_default_protocol_versions()
+                .unwrap()
+                .with_no_client_auth()
         };
 
         let config = match (&self.cert, &self.key) {
