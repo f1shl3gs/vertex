@@ -1,37 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798270612992,
+  "lastUpdate": 1798270614256,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "d0e4ef684ef8b5dd22ebe9b85082704ae83074a9",
-          "message": "Merge pull request #3022 from f1shl3gs/dependabot/cargo/syn-3.0.4\n\nchore(deps): bump syn from 3.0.3 to 3.0.4",
-          "timestamp": "2026-08-30T21:13:43+08:00",
-          "tree_id": "bbbe51480c389629e5d5f16c09d4e15c821e3cdb",
-          "url": "https://github.com/f1shl3gs/vertex/commit/d0e4ef684ef8b5dd22ebe9b85082704ae83074a9"
-        },
-        "date": 1788095739547,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "prometheus/parse_text",
-            "value": 545750,
-            "unit": "ns/op"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2899,6 +2870,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "prometheus/parse_text",
             "value": 303330,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f0499ab49a07f5339abc0174ad7336f8f36a9df4",
+          "message": "Merge pull request #3132 from f1shl3gs/dependabot/cargo/zstd-0.14.6\n\nchore(deps): bump zstd from 0.14.5 to 0.14.6",
+          "timestamp": "2026-12-26T15:34:21+08:00",
+          "tree_id": "2120fe681afa428a99e189a55c263da3630d282f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/f0499ab49a07f5339abc0174ad7336f8f36a9df4"
+        },
+        "date": 1798270590471,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "prometheus/parse_text",
+            "value": 518050,
             "unit": "ns/op"
           }
         ]
