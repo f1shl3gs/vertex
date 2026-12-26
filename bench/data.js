@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798271061883,
+  "lastUpdate": 1798271065774,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "101f0019de8850b917636b57576f5f78902741d1",
-          "message": "Merge pull request #3026 from f1shl3gs/dependabot/cargo/flate2-1.1.10\n\nchore(deps): bump flate2 from 1.1.9 to 1.1.10",
-          "timestamp": "2026-09-01T18:51:54+08:00",
-          "tree_id": "a2d7d0289bb740c146b3abf492cdf48336c085b0",
-          "url": "https://github.com/f1shl3gs/vertex/commit/101f0019de8850b917636b57576f5f78902741d1"
-        },
-        "date": 1788260634239,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 589,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42082.3,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "43914242339fdb15febaf2a472ef70f70dcdd9b1",
           "message": "Merge pull request #3027 from f1shl3gs/dependabot/cargo/indexmap-2.14.1\n\nchore(deps): bump indexmap from 2.14.0 to 2.14.1",
           "timestamp": "2026-09-02T12:51:04+08:00",
@@ -16600,6 +16566,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Baseline",
             "value": 430,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41830.2,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b076a4df59291f6fe73cbecec2fd56322be47553",
+          "message": "Merge pull request #3134 from f1shl3gs/dependabot/cargo/thiserror-2.0.23\n\nchore(deps): bump thiserror from 2.0.21 to 2.0.23",
+          "timestamp": "2026-12-26T15:32:57+08:00",
+          "tree_id": "cf86ca2cc87dd8c4b55a1b19d36c883645e17b71",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b076a4df59291f6fe73cbecec2fd56322be47553"
+        },
+        "date": 1798271041822,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 569,
             "unit": "s"
           },
           {
