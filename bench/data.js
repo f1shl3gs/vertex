@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798270990438,
+  "lastUpdate": 1798271061883,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -16624,45 +16624,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "921dcde50b1e17cde0db02cdf8d285cc83bc873a",
-          "message": "Merge pull request #3019 from f1shl3gs/extensions/heartbeat\n\nextensions: add a simple heartbeat extension",
-          "timestamp": "2026-08-22T13:28:20+08:00",
-          "tree_id": "14e0273567151db7619a40e7afca39e2c5885ae1",
-          "url": "https://github.com/f1shl3gs/vertex/commit/921dcde50b1e17cde0db02cdf8d285cc83bc873a"
-        },
-        "date": 1787377175167,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "haproxy/parse_csv",
-            "value": 7630500,
-            "unit": "ns/op"
-          },
-          {
-            "name": "hwmon_gather",
-            "value": 824720,
-            "unit": "ns/op"
-          },
-          {
-            "name": "loki/valid_label_name",
-            "value": 53.837,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "d0e4ef684ef8b5dd22ebe9b85082704ae83074a9",
           "message": "Merge pull request #3022 from f1shl3gs/dependabot/cargo/syn-3.0.4\n\nchore(deps): bump syn from 3.0.3 to 3.0.4",
           "timestamp": "2026-08-30T21:13:43+08:00",
@@ -20507,6 +20468,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "loki/valid_label_name",
             "value": 41.345,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b076a4df59291f6fe73cbecec2fd56322be47553",
+          "message": "Merge pull request #3134 from f1shl3gs/dependabot/cargo/thiserror-2.0.23\n\nchore(deps): bump thiserror from 2.0.21 to 2.0.23",
+          "timestamp": "2026-12-26T15:32:57+08:00",
+          "tree_id": "cf86ca2cc87dd8c4b55a1b19d36c883645e17b71",
+          "url": "https://github.com/f1shl3gs/vertex/commit/b076a4df59291f6fe73cbecec2fd56322be47553"
+        },
+        "date": 1798271036375,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "haproxy/parse_csv",
+            "value": 6442100,
+            "unit": "ns/op"
+          },
+          {
+            "name": "hwmon_gather",
+            "value": 422180,
+            "unit": "ns/op"
+          },
+          {
+            "name": "loki/valid_label_name",
+            "value": 44.802,
             "unit": "ns/op"
           }
         ]
