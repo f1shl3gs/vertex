@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798270942023,
+  "lastUpdate": 1798270986864,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -13222,40 +13222,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "0dadeee07deb4832cfdfa920cb51e5b85878eb6a",
-          "message": "Merge pull request #3025 from f1shl3gs/dependabot/cargo/lru-0.18.3\n\nchore(deps): bump lru from 0.18.2 to 0.18.3",
-          "timestamp": "2026-09-01T18:51:01+08:00",
-          "tree_id": "cb061229b6515065cb749ae2e06a2d45513d4859",
-          "url": "https://github.com/f1shl3gs/vertex/commit/0dadeee07deb4832cfdfa920cb51e5b85878eb6a"
-        },
-        "date": 1788260497104,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Baseline",
-            "value": 561,
-            "unit": "s"
-          },
-          {
-            "name": "Binary size",
-            "value": 42052.3,
-            "unit": "KiB"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "101f0019de8850b917636b57576f5f78902741d1",
           "message": "Merge pull request #3026 from f1shl3gs/dependabot/cargo/flate2-1.1.10\n\nchore(deps): bump flate2 from 1.1.9 to 1.1.10",
           "timestamp": "2026-09-01T18:51:54+08:00",
@@ -16605,6 +16571,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "Binary size",
             "value": 41830.6,
+            "unit": "KiB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a9907aa9cecc92bb61c025fcc5d62c41f4532a72",
+          "message": "Merge pull request #3133 from f1shl3gs/dependabot/cargo/mimalloc-3.7.3\n\nchore(deps): bump mimalloc from 0.1.52 to 3.7.3",
+          "timestamp": "2026-12-26T15:34:01+08:00",
+          "tree_id": "564b622a3c226aa456adb594651c034158734c5f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/a9907aa9cecc92bb61c025fcc5d62c41f4532a72"
+        },
+        "date": 1798270969368,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Baseline",
+            "value": 430,
+            "unit": "s"
+          },
+          {
+            "name": "Binary size",
+            "value": 41830.2,
             "unit": "KiB"
           }
         ]
