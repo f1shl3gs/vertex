@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798270606380,
+  "lastUpdate": 1798270612992,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "921dcde50b1e17cde0db02cdf8d285cc83bc873a",
-          "message": "Merge pull request #3019 from f1shl3gs/extensions/heartbeat\n\nextensions: add a simple heartbeat extension",
-          "timestamp": "2026-08-22T13:28:20+08:00",
-          "tree_id": "14e0273567151db7619a40e7afca39e2c5885ae1",
-          "url": "https://github.com/f1shl3gs/vertex/commit/921dcde50b1e17cde0db02cdf8d285cc83bc873a"
-        },
-        "date": 1787376685962,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 22.499,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 189.72,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 349.8,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 706.58,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "d0e4ef684ef8b5dd22ebe9b85082704ae83074a9",
           "message": "Merge pull request #3022 from f1shl3gs/dependabot/cargo/syn-3.0.4\n\nchore(deps): bump syn from 3.0.3 to 3.0.4",
           "timestamp": "2026-08-30T21:13:43+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 582.77,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a9907aa9cecc92bb61c025fcc5d62c41f4532a72",
+          "message": "Merge pull request #3133 from f1shl3gs/dependabot/cargo/mimalloc-3.7.3\n\nchore(deps): bump mimalloc from 0.1.52 to 3.7.3",
+          "timestamp": "2026-12-26T15:34:01+08:00",
+          "tree_id": "564b622a3c226aa456adb594651c034158734c5f",
+          "url": "https://github.com/f1shl3gs/vertex/commit/a9907aa9cecc92bb61c025fcc5d62c41f4532a72"
+        },
+        "date": 1798270592794,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 17.043,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 143.54,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 351.9,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 567.21,
             "unit": "ns/op"
           }
         ]
