@@ -24,6 +24,7 @@ use hyper_rustls::ConfigBuilderExt;
 use hyper_util::client::legacy::Client;
 use hyper_util::rt::{TokioExecutor, TokioIo};
 use rustls::ClientConfig;
+use rustls::crypto::CryptoProvider;
 use tokio::net::TcpStream;
 use tokio::task::JoinSet;
 use url::Url;
@@ -527,10 +528,17 @@ async fn probe(
 
         let config = match tls {
             Some(config) => config.client_config()?,
-            None => ClientConfig::builder()
-                .with_native_roots()
-                .map_err(TlsError::NativeCerts)?
-                .with_no_client_auth(),
+            None => {
+                let provider =
+                    CryptoProvider::get_default().expect("default CryptoProvider not defined");
+
+                ClientConfig::builder_with_provider(Arc::clone(provider))
+                    .with_safe_default_protocol_versions()
+                    .unwrap()
+                    .with_native_roots()
+                    .map_err(TlsError::NativeCerts)?
+                    .with_no_client_auth()
+            }
         };
         let connector = TrackingTlsConnector {
             inner: hyper_rustls::HttpsConnector::from((connector, config)),

@@ -2,6 +2,7 @@ use std::env;
 use std::fmt::Debug;
 use std::path::PathBuf;
 
+use rustls::crypto::CryptoProvider;
 use rustls::pki_types::CertificateDer;
 use rustls::{ClientConfig, RootCertStore};
 
@@ -132,7 +133,12 @@ fn load_tls() -> Result<ClientConfig, Error> {
             .map_err(Error::BuildRootCertStore)?;
     }
 
-    let config = ClientConfig::builder()
+    let provider = CryptoProvider::get_default()
+        .expect("default CryptoProvider not defined")
+        .clone();
+    let config = ClientConfig::builder_with_provider(provider)
+        .with_safe_default_protocol_versions()
+        .unwrap()
         .with_root_certificates(root_store)
         .with_no_client_auth();
 
