@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798608548754,
+  "lastUpdate": 1798608551077,
   "repoUrl": "https://github.com/f1shl3gs/vertex",
   "entries": {
     "prometheus": [
@@ -20526,50 +20526,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "417339aa2fd4d32db07f88223b22fd3e6fec5d45",
-          "message": "Merge pull request #3021 from f1shl3gs/dependabot/cargo/crc32fast-1.5.1\n\nchore(deps): bump crc32fast from 1.5.0 to 1.5.1",
-          "timestamp": "2026-08-30T21:14:14+08:00",
-          "tree_id": "11e36e96e6b454d1769dff18c433461316d0e663",
-          "url": "https://github.com/f1shl3gs/vertex/commit/417339aa2fd4d32db07f88223b22fd3e6fec5d45"
-        },
-        "date": 1788095786542,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "tags/insert/1",
-            "value": 16.86,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/5",
-            "value": 146.34,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/10",
-            "value": 269.81,
-            "unit": "ns/op"
-          },
-          {
-            "name": "tags/insert/20",
-            "value": 569.71,
-            "unit": "ns/op"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "26081140+f1shl3gs@users.noreply.github.com",
-            "name": "f1shl3gs",
-            "username": "f1shl3gs"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "73205bd60fc40a2fe6356775f6c7deb8166f0d9b",
           "message": "Merge pull request #3020 from f1shl3gs/dependabot/cargo/quick-xml-0.42.0\n\nchore(deps): bump quick-xml from 0.41.0 to 0.42.0",
           "timestamp": "2026-08-30T21:14:40+08:00",
@@ -24909,6 +24865,50 @@ window.BENCHMARK_DATA = {
           {
             "name": "tags/insert/20",
             "value": 601.11,
+            "unit": "ns/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "26081140+f1shl3gs@users.noreply.github.com",
+            "name": "f1shl3gs",
+            "username": "f1shl3gs"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "05c505d303f42cec38a9cc21a604e95077c55bcc",
+          "message": "Merge pull request #3139 from f1shl3gs/cargo/upgrade\n\nmisc: cargo upgrade",
+          "timestamp": "2026-12-30T13:26:15+08:00",
+          "tree_id": "e3e98e83a3d4f765cde3ad29fa75093026ce615d",
+          "url": "https://github.com/f1shl3gs/vertex/commit/05c505d303f42cec38a9cc21a604e95077c55bcc"
+        },
+        "date": 1798608531869,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "tags/insert/1",
+            "value": 15.702,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/5",
+            "value": 122.52,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/10",
+            "value": 280.31,
+            "unit": "ns/op"
+          },
+          {
+            "name": "tags/insert/20",
+            "value": 513.68,
             "unit": "ns/op"
           }
         ]
