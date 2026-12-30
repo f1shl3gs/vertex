@@ -7,22 +7,22 @@ edition = "2024"
 default = []
 
 [dev-dependencies]
-tokio = { version = "1.54.1", default-features = false, features = ["macros", "rt-multi-thread"] }
-tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt"] }
+tokio = { version = "1.55.1", default-features = false, features = ["macros", "rt-multi-thread"] }
+tracing-subscriber = { version = "0.3.24", default-features = false, features = ["fmt"] }
 
 [dependencies]
 base64 = { version = "0.23.1", default-features = false, features = ["std"] }
 bytes = { version = "1.12.2", default-features = false }
 form_urlencoded = { version = "1.2.3", default-features = false, features = ["alloc"] }
-serde = { version = "1.0.229", default-features = false, features = ["derive"] }
-serde_json = { version = "1.0.154", default-features = false, features = ["std"] }
+serde = { version = "1.0.230", default-features = false, features = ["derive"] }
+serde_json = { version = "1.0.157", default-features = false, features = ["std"] }
 serde_yaml = { git = "https://github.com/f1shl3gs/serde-yaml.git", rev = "62dea63989d8bfd09a9453fa957605dcf09aa4a7", default-features = false }
-thiserror = { version = "2.0.21", default-features = false }
+thiserror = { version = "2.0.27", default-features = false }
 tokio-util = { version = "0.7.20", default-features = false, features = ["codec", "io"] }
-tracing = { version = "0.1.44", default-features = false }
+tracing = { version = "0.1.45", default-features = false }
 
 # TLS
-pem = { version = "4.0.0", default-features = false, features = ["std"] }
+pem = { version = "4.0.1", default-features = false, features = ["std"] }
 rustls = { version = "0.23.47", default-features = false, features = ["ring"] }
 rustls-native-certs = { version = "0.8.5", default-features = false }
 
@@ -33,6 +33,6 @@ futures = { version = "0.3.34", default-features = false, features = ["alloc"] }
 headers = { version = "0.4.2", default-features = false }
 http = { version = "1.6.0", default-features = false }
 http-body-util = { version = "0.1.5", default-features = false }
-hyper = { version = "1.13.0", default-features = false }
-hyper-util = { version = "0.1.21", default-features = false, features = ["client-legacy", "http1"] }
-hyper-rustls = { version = "0.27.10", default-features = false, features = ["http1", "rustls-native-certs"] }
+hyper = { version = "1.13.1", default-features = false }
+hyper-util = { version = "0.1.23", default-features = false, features = ["client-legacy", "http1"] }
+hyper-rustls = { version = "0.27.11", default-features = false, features = ["http1", "rustls-native-certs"] }

@@ -405,7 +405,7 @@ required-features = ["sinks-socket"]
 
 [build-dependencies]
 prost-build = { version = "0.14.6", default-features = false }
-tonic-prost-build = { version = "0.14.9", default-features = false, features = ["transport"] }
+tonic-prost-build = { version = "0.14.11", default-features = false, features = ["transport"] }
 
 [dev-dependencies]
 base64 = { version = "0.23.1", default-features = false }
@@ -415,8 +415,8 @@ event = { path = "lib/event", features = ["test"] }
 framework = { path = "lib/framework", features = ["test-util"] }
 serde_path_to_error = { version = "0.1.20", default-features = false }
 testify = { path = "lib/testify" }
-tokio = { version = "1.54.1", default-features = false, features = ["test-util"] }
-tonic = { version = "0.14.9", default-features = false, features = ["server", "router"]}
+tokio = { version = "1.55.1", default-features = false, features = ["test-util"] }
+tonic = { version = "0.14.11", default-features = false, features = ["server", "router"]}
 
 [dependencies]
 # Workspaces
@@ -445,25 +445,25 @@ vtl = { path = "lib/vtl" }
 mimalloc = { version = "3.7.3", default-features = false, optional = true }
 scudo = { git = "https://github.com/google/rust-scudo", rev = "0b2d15e4dce43c9dea1de55c5cf746130cb0849b", optional = true }
 snmalloc-rs = { version = "0.7.6", optional = true, default-features = false, features = ["build_cc"] }
-tikv-jemallocator = { version = "0.7.0", optional = true, features = ["unprefixed_malloc_on_supported_platforms"] }
-tikv-jemalloc-ctl = { version = "0.7.0", optional = true, features = ["use_std"] }
+tikv-jemallocator = { version = "0.8.0", optional = true, features = ["unprefixed_malloc_on_supported_platforms"] }
+tikv-jemalloc-ctl = { version = "0.8.0", optional = true, features = ["use_std"] }
 
 # Futrures & Tokio
 async-stream = { version = "0.3.6", optional = true }
-async-trait = { version = "0.1.92", default-features = false }
+async-trait = { version = "0.1.95", default-features = false }
 futures = { version = "0.3.34", default-features = false }
-tokio = { version = "1.54.1", default-features = false, features = ["time", "net", "signal", "rt-multi-thread", "io-util"] }
+tokio = { version = "1.55.1", default-features = false, features = ["time", "net", "signal", "rt-multi-thread", "io-util"] }
 tokio-util = { version = "0.7.20", default-features = false, features = ["codec", "time", "net"] }
 
 # Tracing
-tracing = { version = "0.1.44", default-features = false }
+tracing = { version = "0.1.45", default-features = false }
 
 # HTTP
-hyper = { version = "1.13.0", default-features = false, features = ["server"] }
-hyper-rustls = { version = "0.27.10", default-features = false, features = ["rustls-native-certs", "http2"] }
-hyper-util = { version = "0.1.21", default-features = false, features = ["client"] }
+hyper = { version = "1.13.1", default-features = false, features = ["server"] }
+hyper-rustls = { version = "0.27.11", default-features = false, features = ["rustls-native-certs", "http2"] }
+hyper-util = { version = "0.1.23", default-features = false, features = ["client"] }
 http = { version = "1.6.0", default-features = false }
-httpdate = { version = "1.0.3", default-features = false, optional = true }
+httpdate = { version = "1.0.4", default-features = false, optional = true }
 http-body-util = { version = "0.1.5", default-features = false }
 
 # TLS
@@ -473,16 +473,16 @@ rustls = { version = "0.23.47", default-features = false, features = ["ring"] }
 tower = { version = "0.5.3", default-features = false }
 
 # Serde
-serde = { version = "1.0.229", default-features = false, features = ["derive"] }
+serde = { version = "1.0.230", default-features = false, features = ["derive"] }
 serde_yaml = { git = "https://github.com/f1shl3gs/serde-yaml.git", rev = "62dea63989d8bfd09a9453fa957605dcf09aa4a7", default-features = false }
-serde_json = { version = "1.0.154", default-features = false }
+serde_json = { version = "1.0.157", default-features = false }
 
 # GRPC & Protobuf
 prost = { version = "0.14.6", default-features = false, features = ["std"] }
 prost-types = { version = "0.14.6", default-features = false }
-tonic = { version = "0.14.9", default-features = false, optional = true, features = ["transport"] }
-tonic-prost = { version = "0.14.9", default-features = false, optional = true }
-tonic-health = { version = "0.14.9", default-features = false, optional = true }
+tonic = { version = "0.14.11", default-features = false, optional = true, features = ["transport"] }
+tonic-prost = { version = "0.14.11", default-features = false, optional = true }
+tonic-health = { version = "0.14.11", default-features = false, optional = true }
 
 # Profile
 pprof = { version = "0.15.0", default-features = false, optional = true, features = ["flamegraph", "prost-codec"] }
@@ -493,19 +493,19 @@ argh = { version = "0.1.19", default-features = false, features = ["help"] }
 # External libs
 base64 = { version = "0.23.1", default-features = false, optional = true }
 bytes = { version = "1.12.2", default-features = false }
-chrono = { version = "0.4.45", default-features = false }
+chrono = { version = "0.4.46", default-features = false }
 dashmap = { version = "6.2.1", default-features = false, optional = true }
 encoding_rs = { version = "0.8.44", optional = true, features = ["serde"] }
 exitcode = { version = "1.1.2" }
-flate2 = { version = "1.1.11", optional = true }
+flate2 = { version = "1.2.0", optional = true }
 gcra = { git = "https://github.com/f1shl3gs/gcra.git", rev = "c4011e32aa408947decf812dd6fa2eee7492be16", optional = true }
 glob = { version = "0.3.4", default-features = false }
 humanize = { git = "https://github.com/f1shl3gs/humanize", default-features = false, features = ["bytes", "duration", "serde"], rev = "84cfd7acea8e3c69512a2f33496641a92efaff66" }
 hyper-unix = { path = "lib/hyper-unix", optional = true }
-indexmap = { version = "2.14.2", default-features = false, features = ["serde"] }
-inventory = { version = "0.3.25", default-features = false }
-libc = { version = "0.2.191", default-features = false }
-lru = { version = "0.19.2", default-features = false, optional = true }
+indexmap = { version = "2.15.0", default-features = false, features = ["serde"] }
+inventory = { version = "0.3.29", default-features = false }
+libc = { version = "0.2.192", default-features = false }
+lru = { version = "0.19.3", default-features = false, optional = true }
 maxminddb = { git = "https://github.com/f1shl3gs/maxminddb.git", rev = "eb9a6d1861cfe7313589c0e0281ddbb660a88962", optional = true, features = ["mmap", "unsafe-str"] }
 md-5 = { version = "0.11.0", default-features = false, optional = true }
 parking_lot = { version = "0.13.0", default-features = false, optional = true }
@@ -513,14 +513,14 @@ percent-encoding = { version = "2.3.2", default-features = false }
 pin-project-lite = { version = "0.2.19", default-features = false }
 pulsar = { git = "https://github.com/f1shl3gs/pulsar-rs", rev = "bab5d791bb64f9e19d53eef242b8b33c96e836d0", default-features = false, optional = true, features = ["auth-oauth2", "compression", "tokio-rustls-runtime"] }
 quick-xml = { version = "0.43.0", default-features = false, features = ["serialize"], optional = true }
-rand = { version = "0.10.4", default-features = false }
+rand = { version = "0.10.5", default-features = false }
 regex = { version = "1.13.2", default-features = false }
 rskafka = { git = "https://github.com/f1shl3gs/rskafka", rev = "ca211d1e96db16c7e45910ec5eea364e7df118ec", optional = true, features = ["transport-tls"] }
 sbbf = { git = "https://github.com/f1shl3gs/sbbf.git", rev = "d619ab889a9637dd849206568a3023dee7046a8f", optional = true }
 sha1 = { version = "0.11.0", default-features = false, optional = true }
 sha2 = { version = "0.11.3", default-features = false, optional = true }
 snap = { version = "1.1.2", default-features = false, optional = true }
-socket2 = { version = "0.6.5", optional = true, default-features = false}
-thiserror = { version = "2.0.21", default-features = false }
+socket2 = { version = "0.6.7", optional = true, default-features = false}
+thiserror = { version = "2.0.27", default-features = false }
 typetag = { version = "0.2.23" }
 url = { version = "2.5.9", default-features = false, features = ["serde"] }

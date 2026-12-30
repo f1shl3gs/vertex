@@ -13,21 +13,21 @@ tokio-console = ["console-subscriber", "tokio/tracing"]
 [dev-dependencies]
 event = { path = "../event", features = ["test"] }
 proptest = { version = "1.12.0", default-features = false, features = ["std"] }
-rand = { version = "0.10.4", default-features = false }
+rand = { version = "0.10.5", default-features = false }
 rand_distr = { version = "0.6.0", default-features = false }
 testify = { path = "../testify" }
-tokio = { version = "1.54.1", default-features = false, features = ["test-util"] }
+tokio = { version = "1.55.1", default-features = false, features = ["test-util"] }
 tokio-test = { version = "0.4.6", default-features = false }
 tower-test = { version = "0.4.0", default-features = false }
 
 [dependencies]
 async-stream = { version = "0.3.6" }
-async-trait = { version = "0.1.92", default-features = false }
+async-trait = { version = "0.1.95", default-features = false }
 backoff = { path = "../backoff" }
 base64 = { version = "0.23.1", default-features = false }
 buffer = { path = "../buffer" }
 bytes = { version = "1.12.2", default-features = false }
-chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
+chrono = { version = "0.4.46", default-features = false, features = ["clock"] }
 chrono-tz = { version = "0.10.4", default-features = false }
 codecs = { path = "../codecs" }
 configurable = { path = "../configurable" }
@@ -36,7 +36,7 @@ dyn-clone = { version = "1.0.20", default-features = false }
 event = { path = "../event" }
 # TODO: framework should not exit if any error happened
 exitcode = { version = "1.1.2" }
-flate2 = { version = "1.1.11" }
+flate2 = { version = "1.2.0" }
 futures = { version = "0.3.34", default-features = false, features = ["async-await"] }
 glob = { version = "0.3.4", default-features = false }
 headers = { version = "0.4.2", default-features = false }
@@ -44,44 +44,44 @@ humanize = { git = "https://github.com/f1shl3gs/humanize", default-features = fa
 hostname = { path = "../hostname" }
 http = { version = "1.6.0", default-features = false }
 http-body-util = { version = "0.1.5", default-features = false }
-hyper = { version = "1.13.0", default-features = false, features = ["full"] }
-hyper-rustls = { version = "0.27.10", default-features = false, features = ["rustls-native-certs"] }
-hyper-util = { version = "0.1.21", default-features = false, features = ["client", "http1", "http2", "server"] }
-indexmap = { version = "2.14.2", default-features = false, features = ["serde"] }
-inventory = { version = "0.3.25", default-features = false }
+hyper = { version = "1.13.1", default-features = false, features = ["full"] }
+hyper-rustls = { version = "0.27.11", default-features = false, features = ["rustls-native-certs"] }
+hyper-util = { version = "0.1.23", default-features = false, features = ["client", "http1", "http2", "server"] }
+indexmap = { version = "2.15.0", default-features = false, features = ["serde"] }
+inventory = { version = "0.3.29", default-features = false }
 ipnet = { version = "2.12.3", default-features = false }
 listenfd = { version = "1.0.2", default-features = false }
-libc = { version = "0.2.191", default-features = false }
+libc = { version = "0.2.192", default-features = false }
 log_schema = { path = "../log_schema" }
 metrics = { path = "../metrics" }
-pem = { version = "4.0.0", default-features = false, features = ["std"] }
+pem = { version = "4.0.1", default-features = false, features = ["std"] }
 percent-encoding = { version = "2.3.2", default-features = false }
 pin-project-lite = { version = "0.2.19", default-features = false }
 pkcs8 = { version = "0.11.0", default-features = false, features = ["pkcs5", "std", "encryption"] }
-rand = { version = "0.10.4", default-features = false }
+rand = { version = "0.10.5", default-features = false }
 regex = { version = "1.13.2", default-features = false }
 resolver = { path = "../resolver" }
 rustls = { version = "0.23.47", default-features = false, features = ["ring"] }
 rustls-native-certs = { version = "0.8.5", default-features = false }
-serde = { version = "1.0.229", default-features = false, features = ["derive", "std"] }
-serde_json = { version = "1.0.154", default-features = false }
+serde = { version = "1.0.230", default-features = false, features = ["derive", "std"] }
+serde_json = { version = "1.0.157", default-features = false }
 serde_yaml = { git = "https://github.com/f1shl3gs/serde-yaml.git", rev = "62dea63989d8bfd09a9453fa957605dcf09aa4a7", default-features = false }
 snap = { version = "1.1.2", default-features = false }
-socket2 = { version = "0.6.5", default-features = false }
-thiserror = { version = "2.0.21", default-features = false }
-tokio = { version = "1.54.1", default-features = false, features = ["time", "net", "signal", "rt-multi-thread"] }
+socket2 = { version = "0.6.7", default-features = false }
+thiserror = { version = "2.0.27", default-features = false }
+tokio = { version = "1.55.1", default-features = false, features = ["time", "net", "signal", "rt-multi-thread"] }
 tokio-rustls = { version = "0.26.6", default-features = false }
 tokio-stream = { version = "0.1.19", default-features = false, features = ["net", "sync"] }
 tokio-util = { version = "0.7.20", default-features = false, features = ["time"] }
 tower = { version = "0.5.3", default-features = false, features = ["limit", "retry", "timeout"] }
-tracing = { version = "0.1.44", default-features = false }
-tracing-core = { version = "0.1.36", default-features = false }
+tracing = { version = "0.1.45", default-features = false }
+tracing-core = { version = "0.1.37", default-features = false }
 tracing-internal = { path = "../tracing-internal" }
 tracing-limit = { path = "../tracing-limit" }
-tracing-subscriber = { version = "0.3.23", default-features = false, features = ["env-filter", "json", "fmt", "ansi"] }
+tracing-subscriber = { version = "0.3.24", default-features = false, features = ["env-filter", "json", "fmt", "ansi"] }
 tripwire = { path = "../tripwire" }
 twox-hash = { version = "2.1.5", default-features = false, features = ["xxhash64"] }
 typesize = { path = "../typesize" }
 typetag = { version = "0.2.23" }
 value = { path = "../value" }
-zstd = { version = "0.14.5", default-features = false }
+zstd = { version = "0.14.6", default-features = false }
